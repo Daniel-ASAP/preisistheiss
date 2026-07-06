@@ -1,0 +1,1581 @@
+[
+  {
+    "id": "le1-mc-01",
+    "le": "LE1",
+    "topic": "Marketingdefinitionen",
+    "type": "mc",
+    "question": "Welche Aussagen zu den drei klassischen Marketingdefinitionen treffen zu?",
+    "options": [
+      { "text": "Die aktivitätsorientierte Definition entstand in den 1970er Jahren und ist stark durch den Marketing-Mix (4Ps) geprägt.", "correct": true },
+      { "text": "Die beziehungsorientierte Definition ersetzt die aktivitätsorientierte Definition vollständig.", "correct": false },
+      { "text": "Die beziehungsorientierte Definition ist eng mit dem Customer Relationship Marketing (CRM) verbunden und entstand Ende der 1980er Jahre.", "correct": true },
+      { "text": "Die führungsorientierte Definition wurde in den 1980er Jahren entwickelt, aber erst in den 1990ern wissenschaftlich vertieft.", "correct": true }
+    ],
+    "explanation": "Die beziehungsorientierte Definition wirkt in Ergänzung zur aktivitätsorientierten, ersetzt sie aber nicht."
+  },
+  {
+    "id": "le1-mc-02",
+    "le": "LE1",
+    "topic": "Marketing-Mix",
+    "type": "mc",
+    "question": "Welche Bestandteile gehören zum klassischen Marketing-Mix (4 P's)?",
+    "options": [
+      { "text": "Produktpolitik", "correct": true },
+      { "text": "Preispolitik", "correct": true },
+      { "text": "Personalpolitik", "correct": false },
+      { "text": "Kommunikationspolitik", "correct": true }
+    ],
+    "explanation": "Die 4 P's: Produkt-, Preis-, Vertriebs- (Distributions-) und Kommunikationspolitik. Personalpolitik ist kein Bestandteil des klassischen Marketing-Mix."
+  },
+  {
+    "id": "le1-mc-03",
+    "le": "LE1",
+    "topic": "Preisdefinitionen",
+    "type": "mc",
+    "question": "Welche der folgenden Definitionsansätze für den Begriff \"Preis\" wurden in der Vorlesung vorgestellt?",
+    "options": [
+      { "text": "Kalkulatorische Definition (Preis als monetäre Gegenleistung/Entgelt)", "correct": true },
+      { "text": "Psychologische Definition (Preis als subjektives Gefühl)", "correct": false },
+      { "text": "Wertorientierte Definition (das, was Konsumenten zu zahlen bereit sind)", "correct": true },
+      { "text": "Lebenszyklusorientierte Definition (Summe aller mit dem Kauf verbundenen Ausgaben über den Gebrauchszyklus)", "correct": true }
+    ],
+    "explanation": "Eine \"psychologische Definition\" wurde nicht explizit als eigener Ansatz genannt; die vier genannten Ansätze sind kalkulatorisch, betriebswirtschaftlich, lebenszyklusorientiert und wertorientiert."
+  },
+  {
+    "id": "le1-mc-04",
+    "le": "LE1",
+    "topic": "Kundenwert",
+    "type": "mc",
+    "question": "Welche Aussagen zum Kundenwert treffen zu?",
+    "options": [
+      { "text": "Der \"Kundenwert aus Anbietersicht\" beschreibt, wie stark ein Kunde zu den Zielen des Anbieters beiträgt.", "correct": true },
+      { "text": "Der \"Kundenwert aus Nachfragersicht\" (customer value) beschreibt, wie stark ein Anbieter zu den Zielen des Kunden beiträgt.", "correct": true },
+      { "text": "Beide Perspektiven sind identisch und austauschbar.", "correct": false },
+      { "text": "Der \"Kundenwert aus Nachfragersicht\" wird auch als \"Wert des Kunden\" bezeichnet.", "correct": false }
+    ],
+    "explanation": "\"Wert des Kunden\" bezeichnet die Anbietersicht; \"Wert FÜR den Kunden\" die Nachfragersicht (customer value)."
+  },
+  {
+    "id": "le1-mc-05",
+    "le": "LE1",
+    "topic": "Wertbausteine",
+    "type": "mc",
+    "question": "Welche der folgenden zählen zu den Wertbausteinen des Kundenwerts aus Nachfragersicht?",
+    "options": [
+      { "text": "Produktwert", "correct": true },
+      { "text": "Systemwert", "correct": true },
+      { "text": "Finanzwert", "correct": false },
+      { "text": "Servicewert", "correct": true }
+    ],
+    "explanation": "Die 7 Wertbausteine sind: Produkt-, System-, Service-, Informations-, Marken-, Sozialer und Ethischer/Ökologischer Wert. Ein \"Finanzwert\" gehört nicht dazu."
+  },
+  {
+    "id": "le1-mc-06",
+    "le": "LE1",
+    "topic": "Wertbausteine",
+    "type": "mc",
+    "question": "Welche der folgenden zählen ebenfalls zu den 7 Wertbausteinen des Kundenwerts aus Nachfragersicht?",
+    "options": [
+      { "text": "Informationswert", "correct": true },
+      { "text": "Markenwert", "correct": true },
+      { "text": "Sozialer Wert", "correct": true },
+      { "text": "Rechtlicher Wert", "correct": false }
+    ],
+    "explanation": "Ein \"rechtlicher Wert\" wurde nicht als eigener Wertbaustein genannt."
+  },
+  {
+    "id": "le1-mc-07",
+    "le": "LE1",
+    "topic": "PVAL-Formel",
+    "type": "mc",
+    "question": "Welche Aussagen zur Formel PVALi = Σ pvij × wj treffen zu?",
+    "options": [
+      { "text": "PVALi ist der wahrgenommene Gesamtwert eines Angebots i.", "correct": true },
+      { "text": "pvij ist der wahrgenommene Teilwert des Merkmals j von Angebot i.", "correct": true },
+      { "text": "wj ist das relative Gewicht des Merkmals j, wobei die Summe aller wj gleich 1 ist.", "correct": true },
+      { "text": "Die Formel berechnet ausschließlich den objektiven, nicht den wahrgenommenen Wert eines Angebots.", "correct": false }
+    ],
+    "explanation": "PVAL ist explizit der wahrgenommene (subjektive) Gesamtwert, keine objektive Größe."
+  },
+  {
+    "id": "le1-mc-08",
+    "le": "LE1",
+    "topic": "Willingness-to-pay",
+    "type": "mc",
+    "question": "Welche Aussagen zur Zahlungsbereitschaft (Willingness-to-pay, WTP) treffen zu?",
+    "options": [
+      { "text": "Die WTP ist oft nicht ein einzelner Preispunkt, sondern eine Preiszone.", "correct": true },
+      { "text": "Die obere WTP-Grenze wird u.a. durch das Budget des Kunden bestimmt.", "correct": true },
+      { "text": "Die untere WTP-Grenze wird durch Zweifel an der Qualität eines Angebots bestimmt.", "correct": true },
+      { "text": "Die WTP ist für einen Kunden in jedem Kontext identisch und stabil.", "correct": false }
+    ],
+    "explanation": "Die WTP ist laut Vorlesung eine subjektive und instabile Variable, die je nach Kontext und Kunde variiert."
+  },
+  {
+    "id": "le1-mc-09",
+    "le": "LE1",
+    "topic": "Customer Surplus",
+    "type": "mc",
+    "question": "Was bezeichnet der Begriff \"customer surplus\"?",
+    "options": [
+      { "text": "Den Betrag, den ein Kunde \"einspart\", wenn der gezahlte Preis unter der Obergrenze seiner WTP liegt.", "correct": true },
+      { "text": "Die Differenz zwischen Selbstkosten und Verkaufspreis aus Anbietersicht.", "correct": false },
+      { "text": "Den Gewinnzuschlag bei der Zuschlagskalkulation.", "correct": false },
+      { "text": "Die Menge, die bei einem Preis von 0 EUR abgesetzt würde (Sättigungsabsatz).", "correct": false }
+    ],
+    "explanation": "Customer surplus ist die \"Ersparnis\" des Kunden gegenüber seiner maximalen Zahlungsbereitschaft."
+  },
+  {
+    "id": "le1-mc-10",
+    "le": "LE1",
+    "topic": "Preismanagement-Definition",
+    "type": "mc",
+    "question": "Welche Aussagen zur Arbeitsdefinition von \"Preismanagement\" treffen zu?",
+    "options": [
+      { "text": "Preismanagement umfasst alle von Zielen des Anbieters geleiteten Aktivitäten zur Suche, Auswahl und Durchsetzung von Preis-Leistungs-Relationen.", "correct": true },
+      { "text": "Preismanagement wird synonym zu Preispolitik und Pricing verwendet.", "correct": true },
+      { "text": "Preismanagement bezieht sich ausschließlich auf die einmalige, jährliche Preisfestsetzung.", "correct": false },
+      { "text": "Preismanagement betrifft auch die Lösung von damit verbundenen Problemen für Kunden.", "correct": true }
+    ],
+    "explanation": "\"Pricing\" betont explizit den Prozesscharakter (nicht-punktuelle, oft überlappende Arbeitsprozesse) statt einmaliger Preisfestsetzungen."
+  },
+  {
+    "id": "le1-mc-11",
+    "le": "LE1",
+    "topic": "Prozess- vs. Optimierungsperspektive",
+    "type": "mc",
+    "question": "Laut einer in der Vorlesung zitierten Unternehmensbefragung: Welche Aussage trifft zu?",
+    "options": [
+      { "text": "Eine deutliche Mehrheit (71%) sieht die Prozessperspektive des Preismanagements als relevanter an.", "correct": true },
+      { "text": "Eine deutliche Mehrheit sieht die Optimierungsperspektive (Preisoptimierungsparadigma) als relevanter an.", "correct": false },
+      { "text": "Beide Perspektiven wurden von exakt 50% der befragten Unternehmen als gleich relevant angesehen.", "correct": false },
+      { "text": "29% der Unternehmen sehen sich eher im Preisentscheidungs-/Preisoptimierungsparadigma.", "correct": true }
+    ],
+    "explanation": "71% Prozessperspektive, 29% Optimierungs-/Preisentscheidungsparadigma."
+  },
+  {
+    "id": "le1-mc-12",
+    "le": "LE1",
+    "topic": "Klausurformat",
+    "type": "mc",
+    "question": "Welche Aussagen zum Klausurformat (laut Vorlesung) treffen zu?",
+    "options": [
+      { "text": "Die Klausur dauert 60 Minuten.", "correct": true },
+      { "text": "Es gibt 15 Multiple-Choice-Fragen, die jeweils 2 Punkte bringen.", "correct": true },
+      { "text": "Bei MC-Fragen werden für falsch angekreuzte Antworten Minuspunkte vergeben.", "correct": false },
+      { "text": "Die Klausur besteht zu 50% aus Vorlesungsinhalten und zu 50% aus Präsentationscharts.", "correct": true }
+    ],
+    "explanation": "\"0/2\"-Prinzip: volle Punktzahl nur bei komplett korrekter Antwort, sonst 0 Punkte – aber keine Minuspunkte."
+  },
+  {
+    "id": "le1-open-01",
+    "le": "LE1",
+    "topic": "Preisdefinitionen",
+    "type": "open",
+    "question": "Nennen Sie die Definitionsansätze für \"Preis\", die im Kurs explizit besprochen wurden, und erläutern Sie einen davon genauer.",
+    "points": 4,
+    "keyPoints": [
+      "Kalkulatorische Definition: Preis als monetäre Gegenleistung/Entgelt für ein Wirtschaftsgut",
+      "Betriebswirtschaftliche Definition: Preis als Quotient aus Entgelt und Leistungsumfang",
+      "Lebenszyklusorientierte Definition: Summe aller mit dem Kauf verbundenen Ausgaben über den gesamten Gebrauchszyklus",
+      "Wertorientierte Definition: das, was Konsumenten zu zahlen bereit sind"
+    ],
+    "modelAnswer": "Es wurden vier Ansätze unterschieden: (1) kalkulatorisch – Preis als Entgelt für ein Gut, (2) betriebswirtschaftlich – Preis als Quotient aus Entgelt und Leistungsumfang, (3) lebenszyklusorientiert – Summe aller Ausgaben über den gesamten Nutzungszyklus, und (4) wertorientiert – das, was der Kunde bereit ist zu zahlen (customer value)."
+  },
+  {
+    "id": "le1-open-02",
+    "le": "LE1",
+    "topic": "Kundenwert",
+    "type": "open",
+    "question": "Erläutern Sie den Unterschied zwischen \"Kundenwert aus Anbietersicht\" und \"Kundenwert aus Nachfragersicht\".",
+    "points": 3,
+    "keyPoints": [
+      "Anbietersicht: Ausmaß, in dem ein Kunde zu den (monetären/nicht-monetären) Zielen des Anbieters beiträgt = 'Wert des Kunden'",
+      "Nachfragersicht: Ausmaß, in dem ein Anbieter zu den Zielen des Kunden beiträgt = 'Wert FÜR den Kunden' (customer value)",
+      "Beide Perspektiven sind unterschiedlich, aber komplementär"
+    ],
+    "modelAnswer": "Kundenwert aus Anbietersicht misst, wie sehr ein Kunde zur Zielerreichung des Anbieters beiträgt (Wert DES Kunden). Kundenwert aus Nachfragersicht (customer value) misst umgekehrt, wie sehr ein Anbieter zur Zielerreichung des Kunden beiträgt (Wert FÜR den Kunden)."
+  },
+  {
+    "id": "le1-open-03",
+    "le": "LE1",
+    "topic": "Wertbausteine",
+    "type": "open",
+    "question": "Beschreiben Sie mindestens 4 der 7 Wertbausteine des Kundenwerts aus Nachfragersicht anhand je eines Beispiels.",
+    "points": 4,
+    "keyPoints": [
+      "Produktwert: funktionale/emotionale Merkmale des Kernprodukts (z.B. Farbe, Geschmack)",
+      "Systemwert: Bündelung/Kompatibilität verschiedener Elemente (z.B. Produktbündel)",
+      "Servicewert: zusätzliche Dienstleistungen (z.B. Lieferung, Wartung)",
+      "Informationswert: zusätzliche produktbezogene Informationen (z.B. Bewertungen, Trackinginfos)",
+      "Markenwert: Nutzenversprechen durch Marke (z.B. Prestige, Vertrauen)",
+      "Sozialer Wert: Vorteile durch Beziehung zum Anbieter (z.B. Kundenclub)",
+      "Ethischer/Ökologischer Wert: nachhaltige Produktion/faire Arbeitsbedingungen"
+    ],
+    "modelAnswer": "Beispiele: Produktwert (technische Merkmale eines Smartphones), Systemwert (Bündelung von Hardware und Zubehör), Servicewert (kostenlose Lieferung), Markenwert (Prestige einer Luxusmarke), Sozialer Wert (Vorzugsbehandlung im Kundenclub)."
+  },
+  {
+    "id": "le1-open-04",
+    "le": "LE1",
+    "topic": "Willingness-to-pay",
+    "type": "open",
+    "question": "Was versteht man unter \"Zahlungsbereitschaft\" (WTP), und wodurch werden ihre obere und untere Grenze bestimmt?",
+    "points": 3,
+    "keyPoints": [
+      "WTP = Menge an Ressourcen, die ein Kunde bereit ist aufzugeben, für einen bestimmten wahrgenommenen Gesamtwert",
+      "Obere Grenze: Budget des Kunden bzw. wahrgenommenes 'ungerechtfertigtes Opfer'",
+      "Untere Grenze: Zweifel an der Qualität des Angebots (preisorientierte Qualitätswahrnehmung)",
+      "WTP ist meist eine Zone, kein einzelner Preispunkt"
+    ],
+    "modelAnswer": "WTP bezeichnet die Ausgaben, die ein Kunde bereit ist zu tätigen, um einen wahrgenommenen Gesamtwert zu erhalten. Die obere Grenze wird durch das Budget bzw. das subjektive Gefühl eines ungerechtfertigten Opfers bestimmt, die untere Grenze durch Zweifel an der Produktqualität bei zu niedrigem Preis."
+  },
+  {
+    "id": "le1-open-05",
+    "le": "LE1",
+    "topic": "PVAL-Formel",
+    "type": "open",
+    "question": "Entwickeln Sie anhand der PVAL-Formel eine Empfehlung, wie ein Unternehmen den wahrgenommenen Gesamtwert seines Angebots systematisch verbessern könnte.",
+    "points": 4,
+    "keyPoints": [
+      "PVAL = Summe der gewichteten Teilwerte (Σ pvij × wj)",
+      "Ansatzpunkt 1: Teilwerte einzelner Merkmale erhöhen (z.B. Produktqualität verbessern)",
+      "Ansatzpunkt 2: Gewichte der für den Kunden wichtigsten Merkmale gezielt bedienen",
+      "Wichtig: Kundengruppen können unterschiedliche Gewichte haben -> Segmentierung berücksichtigen"
+    ],
+    "modelAnswer": "Da PVAL die gewichtete Summe der wahrgenommenen Teilwerte ist, kann ein Unternehmen den Gesamtwert steigern, indem es entweder die Teilwerte (pvij) einzelner Merkmale verbessert (z.B. Produktqualität, Service) oder gezielt die Merkmale stärkt, die für die Zielgruppe das höchste Gewicht (wj) haben – z.B. durch Marktforschung ermittelt. Da Gewichte zwischen Kundensegmenten variieren können, sollte die Strategie segmentspezifisch angepasst werden."
+  },
+
+  {
+    "id": "le2-mc-01",
+    "le": "LE2",
+    "topic": "Preis-Absatz-Funktion",
+    "type": "mc",
+    "question": "Welche Aussagen zur Preis-Absatz-Funktion treffen zu?",
+    "options": [
+      { "text": "Je höher der Preis, desto geringer die Absatzmenge.", "correct": true },
+      { "text": "Der Höchstpreis ist der Preis, bei dem die Absatzmenge auf 0 sinkt.", "correct": true },
+      { "text": "Der Sättigungsabsatz beschreibt die Absatzmenge bei einem Preis von 0 EUR.", "correct": true },
+      { "text": "Die Preiselastizität misst die absolute Veränderung der Absatzmenge bei einer Preisänderung um 1 Einheit.", "correct": false }
+    ],
+    "explanation": "Die absolute Veränderung bei 1 Einheit Preisänderung beschreibt den Grenzabsatz, nicht die Preiselastizität (die misst relative Veränderungen in %)."
+  },
+  {
+    "id": "le2-mc-02",
+    "le": "LE2",
+    "topic": "Verhaltenswissenschaftliche Perspektive",
+    "type": "mc",
+    "question": "Welche der folgenden Begriffe zählen zu den \"kognitiven Prozessen\" im Preismanagement aus verhaltenswissenschaftlicher Perspektive?",
+    "options": [
+      { "text": "Preiswahrnehmung", "correct": true },
+      { "text": "Preisemotionen", "correct": false },
+      { "text": "Preiswissen", "correct": true },
+      { "text": "Preisbereitschaft", "correct": false }
+    ],
+    "explanation": "Preisemotionen zählen zu den aktivierenden Prozessen, Preisbereitschaft zu den Intentionen."
+  },
+  {
+    "id": "le2-mc-03",
+    "le": "LE2",
+    "topic": "Preisgünstigkeit vs. Preiswürdigkeit",
+    "type": "mc",
+    "question": "Was unterscheidet Preiswürdigkeit von Preisgünstigkeit?",
+    "options": [
+      { "text": "Preiswürdigkeit vergleicht mit der Qualität, Preisgünstigkeit mit der Konkurrenz.", "correct": true },
+      { "text": "Preisgünstigkeit ist mehrdimensional, Preiswürdigkeit eindimensional.", "correct": false },
+      { "text": "Preiswürdigkeit betrifft den gesamten Preis-Leistungs-Quotienten.", "correct": true },
+      { "text": "Beide Begriffe sind synonym.", "correct": false }
+    ],
+    "explanation": "Preisgünstigkeit ist die eindimensionale Bewertung im Vergleich zur Konkurrenz, Preiswürdigkeit die mehrdimensionale Bewertung des Preis-Leistungs-Verhältnisses."
+  },
+  {
+    "id": "le2-mc-04",
+    "le": "LE2",
+    "topic": "Homo oeconomicus",
+    "type": "mc",
+    "question": "Welche Annahmen gehören zum Modell des \"perfekten Wettbewerbs\" (homo oeconomicus)?",
+    "options": [
+      { "text": "Alle Verkäufer bieten identische, homogene Güter an.", "correct": true },
+      { "text": "Käufer und Verkäufer verfügen über perfekte Informationen.", "correct": true },
+      { "text": "Es gibt nur wenige, marktbeherrschende Anbieter (Oligopol).", "correct": false },
+      { "text": "Der Preis ist das einzige Kaufkriterium.", "correct": true }
+    ],
+    "explanation": "Das Modell geht von einer unendlichen Anzahl an Käufern/Verkäufern (Polypol), nicht von einem Oligopol, aus."
+  },
+  {
+    "id": "le2-mc-05",
+    "le": "LE2",
+    "topic": "Preisemotionen",
+    "type": "mc",
+    "question": "Welche der folgenden zählen zu den 4 möglichen Effekten von Preisemotionen?",
+    "options": [
+      { "text": "Aktivierungseffekt", "correct": true },
+      { "text": "Impulskaufeffekt", "correct": true },
+      { "text": "Einlulleffekt", "correct": true },
+      { "text": "Skimmingeffekt", "correct": false }
+    ],
+    "explanation": "Die 4 Effekte sind: Aktivierungs-, Impulskauf-, Einlull- und Imageeffekt. \"Skimming\" ist eine Preisstrategie, kein Preisemotionseffekt."
+  },
+  {
+    "id": "le2-mc-06",
+    "le": "LE2",
+    "topic": "Preisemotionen",
+    "type": "mc",
+    "question": "Welche Aussage beschreibt den \"Einlulleffekt\" von Preisemotionen korrekt?",
+    "options": [
+      { "text": "Preisemotionen können rationale Preisabwägungen in den Hintergrund drängen oder blockieren.", "correct": true },
+      { "text": "Er dient dazu, ein Angebot überhaupt erst ins Blickfeld der Kunden zu rücken.", "correct": false },
+      { "text": "Er beschreibt, wie Preiserlebnisse ein Preisimage mit positiven Gefühlen aufladen.", "correct": false },
+      { "text": "Er löst insbesondere bei spontanen Konsumenten Impulskäufe aus.", "correct": false }
+    ],
+    "explanation": "Option 2 beschreibt den Aktivierungseffekt, Option 3 den Imageeffekt, Option 4 den Impulskaufeffekt."
+  },
+  {
+    "id": "le2-mc-07",
+    "le": "LE2",
+    "topic": "Preiswahrnehmungseffekte",
+    "type": "mc",
+    "question": "Welche der folgenden Effekte auf die Preiswahrnehmung wurden in der Vorlesung genannt?",
+    "options": [
+      { "text": "Preisschwelleneffekt", "correct": true },
+      { "text": "Preisrundungseffekt", "correct": true },
+      { "text": "Eckartikeleffekt", "correct": true },
+      { "text": "Ankereffekt", "correct": false }
+    ],
+    "explanation": "Genannt wurden: Preisschwellen-, Preisrundungs-, Eckartikel-, Preisfärbungseffekt und Preis-Framing. Ein \"Ankereffekt\" wurde nicht explizit unter diesem Namen behandelt."
+  },
+  {
+    "id": "le2-mc-08",
+    "le": "LE2",
+    "topic": "Preiswahrnehmungseffekte",
+    "type": "mc",
+    "question": "Welche Aussage beschreibt den \"Preisrundungseffekt\" korrekt?",
+    "options": [
+      { "text": "9er-Preise werden von Konsumenten abgerundet wahrgenommen; in Deutschland enden ca. 75% der Supermarktartikel auf .99.", "correct": true },
+      { "text": "Preispunkte, bei denen sich die Preiswahrnehmung sprunghaft ändert (z.B. teuer -> sehr teuer).", "correct": false },
+      { "text": "Andere Preisgünstigkeits-Indikatoren wie eine rote Preistafel färben auf die Preiswahrnehmung ab.", "correct": false },
+      { "text": "Eckartikel bekommen besondere Aufmerksamkeit und benötigen daher attraktive Preise.", "correct": false }
+    ],
+    "explanation": "Option 2 = Preisschwelleneffekt, Option 3 = Preisfärbungseffekt, Option 4 = Eckartikeleffekt."
+  },
+  {
+    "id": "le2-mc-09",
+    "le": "LE2",
+    "topic": "van-Westendorp-Modell",
+    "type": "mc",
+    "question": "Welche Aussagen zum van-Westendorp-Modell treffen zu?",
+    "options": [
+      { "text": "Es misst die Zahlungsbereitschaft und Preissensitivität von Kunden mithilfe von 4 Fragen.", "correct": true },
+      { "text": "Der Indifferenzpreis ist der Schnittpunkt der roten und grünen Linie.", "correct": true },
+      { "text": "Das Preisoptimum ist der Schnittpunkt zwischen dunkelroter und blauer Linie.", "correct": true },
+      { "text": "Das Modell basiert auf einem direkten Paarvergleich von Produktalternativen.", "correct": false }
+    ],
+    "explanation": "Der direkte Paarvergleich von Produktalternativen ist charakteristisch für die Conjoint-Analyse, nicht das van-Westendorp-Modell."
+  },
+  {
+    "id": "le2-mc-10",
+    "le": "LE2",
+    "topic": "Conjoint-Analyse",
+    "type": "mc",
+    "question": "Welche Empfehlungen zur Durchführung einer Conjoint-Analyse wurden genannt?",
+    "options": [
+      { "text": "Die Merkmale sollten für die Kaufentscheidung relevant sein.", "correct": true },
+      { "text": "Es sollten möglichst viele (>15) Merkmale mit vielen Ausprägungen verwendet werden.", "correct": false },
+      { "text": "Die Merkmale sollten kompensatorisch sein (keine k.o.-Merkmale).", "correct": true },
+      { "text": "Die Merkmale sollten durch das Unternehmen beeinflussbar sein.", "correct": true }
+    ],
+    "explanation": "Empfohlen werden nicht mehr als 10 Merkmale mit je 2-6 Ausprägungen – nicht möglichst viele."
+  },
+  {
+    "id": "le2-mc-11",
+    "le": "LE2",
+    "topic": "Preis-Absatz-Funktion",
+    "type": "mc",
+    "question": "Welche Aussagen zu Höchstpreis und Sättigungsabsatz treffen zu?",
+    "options": [
+      { "text": "Der Höchstpreis ist definiert durch f(p) = 0.", "correct": true },
+      { "text": "Der Sättigungsabsatz ist definiert durch f(0) = x.", "correct": true },
+      { "text": "Der Höchstpreis beschreibt die Absatzmenge bei einem Preis von 0 EUR.", "correct": false },
+      { "text": "Der Sättigungsabsatz ist der Preis, bei dem die Nachfrage auf 0 sinkt.", "correct": false }
+    ],
+    "explanation": "Höchstpreis = Preis, bei dem Absatz auf 0 sinkt (f(p)=0). Sättigungsabsatz = Absatzmenge bei Preis 0 (f(0)=x). Optionen 3 und 4 vertauschen die Definitionen."
+  },
+  {
+    "id": "le2-mc-12",
+    "le": "LE2",
+    "topic": "Preisinteresse",
+    "type": "mc",
+    "question": "Welche Faktoren erhöhen laut Vorlesung das Preisinteresse von Konsumenten?",
+    "options": [
+      { "text": "Hohes Involvement des Käufers", "correct": true },
+      { "text": "Hohe Suchkosten", "correct": false },
+      { "text": "Hohes wahrgenommenes Kaufrisiko", "correct": true },
+      { "text": "Hoher Zeitdruck", "correct": false }
+    ],
+    "explanation": "Suchkosten (-) und Zeitdruck (-) senken das Preisinteresse; Involvement (+) und Kaufrisiko (+) erhöhen es."
+  },
+  {
+    "id": "le2-mc-13",
+    "le": "LE2",
+    "topic": "Preiswissen",
+    "type": "mc",
+    "question": "Welche der folgenden zählen zu den in der Vorlesung genannten Merkmalen des Preiswissens?",
+    "options": [
+      { "text": "Genauigkeit (Präzision und Aktualität)", "correct": true },
+      { "text": "Verfügbarkeit", "correct": true },
+      { "text": "Selbstsicherheit bezüglich der Genauigkeit", "correct": true },
+      { "text": "Preiselastizität", "correct": false }
+    ],
+    "explanation": "Preiselastizität ist ein Konzept der Preis-Absatz-Funktion, kein Merkmal des Preiswissens (Inhalt, Umfang, Genauigkeit, Form der Abspeicherung, Verfügbarkeit, Selbstsicherheit)."
+  },
+  {
+    "id": "le2-mc-14",
+    "le": "LE2",
+    "topic": "Preiszufriedenheit",
+    "type": "mc",
+    "question": "Welche Determinanten der Preiszufriedenheit wurden (mit empirischen Zusammenhangswerten) genannt?",
+    "options": [
+      { "text": "Preiswürdigkeit", "correct": true },
+      { "text": "Preistransparenz", "correct": true },
+      { "text": "Preisfairness", "correct": true },
+      { "text": "Preiselastizität", "correct": false }
+    ],
+    "explanation": "Genannt wurden Preiswürdigkeit, -transparenz, -fairness, -vorteilhaftigkeit, -zuverlässigkeit und -sicherheit."
+  },
+  {
+    "id": "le2-mc-15",
+    "le": "LE2",
+    "topic": "Prospect-Theorie",
+    "type": "mc",
+    "question": "Welche Aussagen zur Prospect-Theorie im Kontext der Preisgünstigkeitsurteile treffen zu?",
+    "options": [
+      { "text": "Günstigere Preise als erwartet gelten als 'Gains' (Gewinne).", "correct": true },
+      { "text": "Ungünstigere Preise als erwartet gelten als 'Losses' (Verluste).", "correct": true },
+      { "text": "Preisgünstigkeitsurteile orientieren sich am individuellen 'Mittleren Preisempfinden (MPE)'.", "correct": true },
+      { "text": "Die Prospect-Theorie erklärt primär die Preiswürdigkeit, nicht die Preisgünstigkeit.", "correct": false }
+    ],
+    "explanation": "Die Prospect-Theorie wird zur Erklärung von Preisgünstigkeitsurteilen herangezogen (Vergleich zum Wettbewerb), nicht primär der Preiswürdigkeit (Vergleich zur Qualität)."
+  },
+  {
+    "id": "le2-mc-16",
+    "le": "LE2",
+    "topic": "Preisinteresse",
+    "type": "mc",
+    "question": "Wie ist \"Preisinteresse\" laut Vorlesung definiert?",
+    "options": [
+      { "text": "Das Bedürfnis eines Nachfragers, bei Kaufentscheidungen den Preis und Kaufalternativen zu berücksichtigen und nach Preisinformationen zu suchen.", "correct": true },
+      { "text": "Eine angenehme oder unangenehme subjektive Empfindung über Preise.", "correct": false },
+      { "text": "Die sensorische Aufnahme von Preisinformationen und deren Enkodierung.", "correct": false },
+      { "text": "Die grundsätzliche Absicht, höchstens einen bestimmten Preis zu akzeptieren.", "correct": false }
+    ],
+    "explanation": "Option 2 beschreibt Preisemotionen, Option 3 die Preiswahrnehmung, Option 4 die Preisbereitschaft (WTP)."
+  },
+  {
+    "id": "le2-open-01",
+    "le": "LE2",
+    "topic": "Preisinteresse",
+    "type": "open",
+    "question": "Nennen Sie 3 Aspekte, die das Preisinteresse von Konsumenten beeinflussen.",
+    "points": 3,
+    "keyPoints": [
+      "Involvement des Käufers (+)",
+      "Suchkosten (-) und Zeitdruck (-)",
+      "Wahrgenommenes Kaufrisiko (+) und Variety Seeking (+)"
+    ],
+    "modelAnswer": "Käuferspezifika (Involvement, +), Situationsspezifika (Suchkosten -, Zeitdruck -) sowie Produktspezifika (Kaufrisiko +, Variety Seeking +) beeinflussen das Preisinteresse."
+  },
+  {
+    "id": "le2-open-02",
+    "le": "LE2",
+    "topic": "Preisgünstigkeit vs. Preiswürdigkeit",
+    "type": "open",
+    "question": "Erläutern Sie den Unterschied zwischen Preisgünstigkeit und Preiswürdigkeit.",
+    "points": 3,
+    "keyPoints": [
+      "Preisgünstigkeit: eindimensionale Bewertung, Vergleich zur Konkurrenz",
+      "Preiswürdigkeit: mehrdimensionale Bewertung, Vergleich zur Produkt-/Dienstleistungsqualität",
+      "Preiswürdigkeit bezieht sich auf den gesamten Preis-Leistungs-Quotienten"
+    ],
+    "modelAnswer": "Preisgünstigkeitsurteile sind eindimensionale Preisbewertungen relativ zur Konkurrenz (orientiert am mittleren Preisempfinden). Preiswürdigkeitsurteile sind mehrdimensional und beziehen die Qualität mit ein – sie bewerten das gesamte Preis-Leistungs-Verhältnis, nicht nur den Preis selbst."
+  },
+  {
+    "id": "le2-open-03",
+    "le": "LE2",
+    "topic": "van-Westendorp-Modell",
+    "type": "open",
+    "question": "Entwickeln Sie anhand des van-Westendorp-Modells eine Empfehlung, in welcher Preisspanne ein Unternehmen sein Produkt positionieren sollte, und begründen Sie den optimalen Preispunkt.",
+    "points": 5,
+    "keyPoints": [
+      "4 Fragen: zu günstig/Qualitätszweifel, günstig, teuer, zu teuer",
+      "Preisspanne = Schnittpunkte roter/blauer Linie (untere Grenze) und dunkelroter/grüner Linie (obere Grenze)",
+      "Preisoptimum = Schnittpunkt dunkelrote/blaue Linie -> geringster Kaufwiderstand, höchster vermuteter Umsatz",
+      "Indifferenzpreis = Schnittpunkt rote/grüne Linie -> Maß für Preissensitivität"
+    ],
+    "modelAnswer": "Über die 4 van-Westendorp-Fragen lässt sich eine Preisspanne ermitteln, innerhalb derer die meisten Kunden kaufbereit sind (zwischen unterer und oberer Preisgrenze). Empfehlenswert ist eine Positionierung nahe dem Preisoptimum (Schnittpunkt dunkelrote/blaue Linie), da dort der Kaufwiderstand am geringsten und der vermutete Umsatz am höchsten ist. Der Indifferenzpreis (Schnittpunkt rote/grüne Linie) gibt zusätzlich Aufschluss über die Preissensitivität der Zielgruppe."
+  },
+  {
+    "id": "le2-open-04",
+    "le": "LE2",
+    "topic": "Preisemotionen",
+    "type": "open",
+    "question": "Beschreiben Sie 2 der 4 Preisemotions-Effekte und geben Sie je ein Praxisbeispiel.",
+    "points": 4,
+    "keyPoints": [
+      "Aktivierungseffekt: lenkt Aufmerksamkeit auf Angebot/Kommunikation",
+      "Impulskaufeffekt: emotionalisierende Stimuli (Rabatte, Zugaben) lösen Spontankäufe aus, v.a. bei Knappheit",
+      "Einlulleffekt: Preisemotionen blockieren rationale Preis-/Qualitätsabwägung",
+      "Imageeffekt: Preiserlebnisse laden das Preisimage emotional positiv auf"
+    ],
+    "modelAnswer": "Beispiel Impulskauf-Effekt: Eine zeitlich begrenzte Rabattaktion (\"nur heute -30%\") löst Spontankäufe aus, da der Knappheitscharakter betont wird. Beispiel Einlull-Effekt: Kunden bewerten Bonuspunkte eines Treueprogramms oft überproportional positiv, obwohl die tatsächliche Ersparnis (Bonusquote) gering ist – die Emotion überdeckt die rationale Kalkulation."
+  },
+  {
+    "id": "le2-open-05",
+    "le": "LE2",
+    "topic": "Conjoint-Analyse",
+    "type": "open",
+    "question": "Was versteht man unter der Conjoint-Analyse, und welche 2 Vor- sowie 2 Nachteile hat sie?",
+    "points": 5,
+    "keyPoints": [
+      "Dekompositionelles Verfahren: analysiert Nutzen/Wert aus Produkten mit bestimmten Merkmalen",
+      "Kunden vergleichen Produkte im direkten (Paar-)Vergleich statt Merkmale einzeln zu bewerten",
+      "Vorteile: realistische Erfassung der Merkmalsbedeutung, auch für neue Produkte einsetzbar",
+      "Nachteile: funktioniert nur mit begrenzter Merkmalsanzahl, erfasst keine emotionale Komponente, aufwendig"
+    ],
+    "modelAnswer": "Die Conjoint-Analyse ist ein dekompositionelles Verfahren, das den Gesamtnutzen von Produkten mit bestimmten Merkmalsausprägungen (z.B. Preis, Marke) über direkte Produktvergleiche ermittelt und daraus Teilnutzenwerte je Merkmal berechnet. Vorteile: realistische, konkrete Erfassung der Merkmalsbedeutung; auch für neue Produkte nutzbar. Nachteile: funktioniert nur mit begrenzter Merkmalsanzahl zufriedenstellend; erfasst keine emotionalen Kaufkomponenten; ist aufwendig und statistisch anspruchsvoll."
+  },
+  {
+    "id": "le2-open-06",
+    "le": "LE2",
+    "topic": "Homo oeconomicus",
+    "type": "open",
+    "question": "Erläutern Sie, warum Kunden gemäß der Verhaltenstheorie nicht als \"homo oeconomicus\" beschrieben werden können. Nennen Sie mindestens 2 Argumente aus der Vorlesung.",
+    "points": 3,
+    "keyPoints": [
+      "Kunden berücksichtigen weitere Faktoren als Preis/Menge (z.B. Marke, Werbung)",
+      "Preis hat nicht in jeder Kaufsituation die gleiche Bedeutung für denselben Kunden",
+      "Beispiele wie Handelsmarken-Phänomen, 'shrinkflation', Preis als Imagefaktor widersprechen rein rationalem Verhalten"
+    ],
+    "modelAnswer": "Kunden verhalten sich nicht rein rational wie im Modell des vollkommenen Wettbewerbs beschrieben: Sie berücksichtigen zusätzliche Faktoren wie Marke und Werbung, nicht nur Preis und Menge. Zudem hat der Preis für denselben Kunden je nach Kaufsituation unterschiedliche Bedeutung. Praxisbeispiele wie die Wirkung von Preisen als Imagefaktor (teure vs. günstige Krawatte) oder Handelsmarken-Präferenzen zeigen, dass Kaufentscheidungen von Emotionen und Wahrnehmung geprägt sind, nicht nur von objektiven Preis-Mengen-Kalkülen."
+  },
+
+  {
+    "id": "le3-mc-01",
+    "le": "LE3",
+    "topic": "Preismanagement-Prozess",
+    "type": "mc",
+    "question": "Welche der folgenden zählen zu den 6 Phasen des Preismanagement-Prozesses?",
+    "options": [
+      { "text": "Preisanalyse", "correct": true },
+      { "text": "Preisstrategie", "correct": true },
+      { "text": "Preiscontrolling", "correct": true },
+      { "text": "Preisforschung", "correct": false }
+    ],
+    "explanation": "Die 6 Phasen: Preisanalyse, -strategie, -festlegung, -durchsetzung, -controlling, -anpassung. \"Preisforschung\" ist keine eigene Phase."
+  },
+  {
+    "id": "le3-mc-02",
+    "le": "LE3",
+    "topic": "3K's der Preisanalyse",
+    "type": "mc",
+    "question": "Welche der \"3 K's\" der Preisanalyse wurden genannt?",
+    "options": [
+      { "text": "Konkurrenzanalysen", "correct": true },
+      { "text": "Kundenanalysen", "correct": true },
+      { "text": "Kostenanalysen", "correct": true },
+      { "text": "Kapazitätsanalysen", "correct": false }
+    ],
+    "explanation": "Die \"3 K's\": Konkurrenz-, Kunden- und Kostenanalysen."
+  },
+  {
+    "id": "le3-mc-03",
+    "le": "LE3",
+    "topic": "Zuschlagskalkulation",
+    "type": "mc",
+    "question": "Zur Formel der Zuschlagskalkulation pi = ki × (1 + g/100): Welche Aussagen treffen zu?",
+    "options": [
+      { "text": "ki steht für die Stück- bzw. Selbstkosten des Produkts i.", "correct": true },
+      { "text": "g steht für den Gewinnzuschlag.", "correct": true },
+      { "text": "Die Formel berücksichtigt explizit die Nachfrage nach dem Produkt.", "correct": false },
+      { "text": "Es handelt sich um ein kostenbasiertes Kalkulationsverfahren.", "correct": true }
+    ],
+    "explanation": "Die Zuschlagskalkulation ist rein kostenbasiert und berücksichtigt keine Nachfrageaspekte."
+  },
+  {
+    "id": "le3-mc-04",
+    "le": "LE3",
+    "topic": "Preisstrategie-Elemente",
+    "type": "mc",
+    "question": "Welche der folgenden zählen zu den 4 Elementen der Preisstrategie-Bestimmung?",
+    "options": [
+      { "text": "Preispositionierung", "correct": true },
+      { "text": "Preissegmentierung", "correct": true },
+      { "text": "Preisdifferenzierung", "correct": true },
+      { "text": "Preisdurchsetzung", "correct": false }
+    ],
+    "explanation": "Die 4 Elemente: Preispositionierung, -segmentierung, Preislinien-Konzept, Preisdifferenzierung. Preisdurchsetzung ist eine eigene Prozessphase (4.4), kein Element der Preisstrategie."
+  },
+  {
+    "id": "le3-mc-05",
+    "le": "LE3",
+    "topic": "Preispositionierung",
+    "type": "mc",
+    "question": "Welche Aussagen zur Hoch-, Mittel- und Niedrigpreisstrategie treffen zu?",
+    "options": [
+      { "text": "Die Hochpreisstrategie ist i.d.R. mit klar wahrnehmbaren Leistungsvorteilen und hohem Prestigewert verbunden.", "correct": true },
+      { "text": "Die Mittelpreisstrategie sichert ein gutes, überdurchschnittliches Qualitätsniveau bei breiter Marktanerkennung.", "correct": true },
+      { "text": "Die Niedrigpreisstrategie verzichtet vollständig auf ein Mindestqualitätsniveau.", "correct": false },
+      { "text": "Die Niedrigpreisstrategie ist häufig mit aktivem Marktauftritt und breiter Distribution verbunden.", "correct": true }
+    ],
+    "explanation": "Auch die Niedrigpreisstrategie sichert laut Vorlesung ein Mindestniveau an Leistung, verzichtet nicht vollständig darauf."
+  },
+  {
+    "id": "le3-mc-06",
+    "le": "LE3",
+    "topic": "Kostenführerschaft/Differenzierung",
+    "type": "mc",
+    "question": "Welche der folgenden sind Risiken der Kostenführerschaftsstrategie (nicht der Differenzierung)?",
+    "options": [
+      { "text": "Imitation der Kostenführerschaft durch Konkurrenten", "correct": true },
+      { "text": "Zu hoher Kostenfokus, der Kundenwünsche vernachlässigt", "correct": true },
+      { "text": "Wertverlust des Differenzierungsmerkmals durch Imitation der Konkurrenz", "correct": false },
+      { "text": "Innovationen von Wettbewerbern, die noch günstiger produzieren", "correct": true }
+    ],
+    "explanation": "Der Wertverlust durch Imitation eines Differenzierungsmerkmals ist ein Risiko der Differenzierungsstrategie, nicht der Kostenführerschaft."
+  },
+  {
+    "id": "le3-mc-07",
+    "le": "LE3",
+    "topic": "Veblen-Effekt",
+    "type": "mc",
+    "question": "Welche Aussagen zum Veblen-Effekt treffen zu?",
+    "options": [
+      { "text": "Er beschreibt ein 'anormales Nachfrageverhalten' in obersten Preissegmenten.", "correct": true },
+      { "text": "Entgegen dem 'Gesetz der Nachfrage' steigt die Nachfrage bei steigenden Preisen.", "correct": true },
+      { "text": "Er wird auch Geltungs- oder Prestigekonsum genannt.", "correct": true },
+      { "text": "Er wurde erstmals im Jahr 1999 beschrieben.", "correct": false }
+    ],
+    "explanation": "Thorstein Veblen beschrieb den Effekt bereits 1899, nicht 1999."
+  },
+  {
+    "id": "le3-mc-08",
+    "le": "LE3",
+    "topic": "Premium vs. Luxus",
+    "type": "mc",
+    "question": "Welche Aussage zur Abgrenzung von Premium und Luxus trifft zu?",
+    "options": [
+      { "text": "Die Abgrenzung zwischen Premium und Luxus ist in der Praxis nicht immer eindeutig ('Unschärfen an den Rändern').", "correct": true },
+      { "text": "Premium und Luxus sind exakt deckungsgleiche Begriffe.", "correct": false },
+      { "text": "Die Preispositionierung 'Luxus' erfordert stringente Abstimmung aller Marketing-Mix-Bereiche.", "correct": true },
+      { "text": "Luxuspositionierung betrifft ausschließlich die Preispolitik, unabhängig von anderen Marketing-Mix-Elementen.", "correct": false }
+    ],
+    "explanation": "Die Wahl einer Luxus-Preisposition ist eine strategische Entscheidung, die alle Marketing-Mix-Bereiche betrifft, nicht nur die Preispolitik."
+  },
+  {
+    "id": "le3-mc-09",
+    "le": "LE3",
+    "topic": "Preissegmentierung",
+    "type": "mc",
+    "question": "Was versteht man unter \"Preissegmentierung\"?",
+    "options": [
+      { "text": "Die Nutzung von Merkmalen des Preisverhaltens von Kunden zur Beschreibung/Unterteilung von Märkten und Zielgruppenauswahl.", "correct": true },
+      { "text": "Die Bündelung mehrerer Produkte zu einem reduzierten Gesamtpreis.", "correct": false },
+      { "text": "Die Festlegung unterschiedlicher Preise für dasselbe Produkt nach räumlichen/zeitlichen Kriterien.", "correct": false },
+      { "text": "Die Zuordnung von Preisen zu Produktlinien unter Berücksichtigung von Interdependenzen.", "correct": false }
+    ],
+    "explanation": "Option 2 beschreibt Preisbündelung, Option 3 Preisdifferenzierung, Option 4 das Preislinien-Konzept."
+  },
+  {
+    "id": "le3-mc-10",
+    "le": "LE3",
+    "topic": "Preislinien-Konzept",
+    "type": "mc",
+    "question": "Welche der folgenden zählen zu den Elementen des Preislinien-Konzepts?",
+    "options": [
+      { "text": "Preislinienstruktur (Preislagenbesetzung/-abstände)", "correct": true },
+      { "text": "Programmausgleich (Subventionierung im Programm)", "correct": true },
+      { "text": "Sukzessivausgleich (Subventionierung von Erstgeschäften)", "correct": true },
+      { "text": "Preisschwelleneffekt", "correct": false }
+    ],
+    "explanation": "Der Preisschwelleneffekt gehört zur Preiswahrnehmung (LE2), nicht zum Preislinien-Konzept."
+  },
+  {
+    "id": "le3-mc-11",
+    "le": "LE3",
+    "topic": "Preislinien-Konzept Beispiele",
+    "type": "mc",
+    "question": "Welche Zuordnung von Beispiel zu Preislinien-Element ist korrekt?",
+    "options": [
+      { "text": "Nespresso-Maschine günstig, Kapseln teurer = Sukzessivausgleich", "correct": true },
+      { "text": "Subventionierung der BMW 3er-Reihe durch die BMW 5er-Reihe = Programmausgleich", "correct": true },
+      { "text": "BMW 1er bis 8er-Reihe = Preislinienstruktur", "correct": true },
+      { "text": "Nespresso-Beispiel = Preislinienstruktur", "correct": false }
+    ],
+    "explanation": "Das Nespresso-Beispiel (günstige Erstanschaffung, teurere Folgekäufe) ist das klassische Beispiel für Sukzessivausgleich."
+  },
+  {
+    "id": "le3-mc-12",
+    "le": "LE3",
+    "topic": "Kostenanalyse/Selbstkosten",
+    "type": "mc",
+    "question": "Welche Aussagen zur Ermittlung der Selbstkosten treffen zu?",
+    "options": [
+      { "text": "Materialeinzelkosten (EKM) und Materialgemeinkosten (GKM) bilden zusammen die Materialkosten.", "correct": true },
+      { "text": "Fertigungslohn (EKFL) und Fertigungsgemeinkosten (GKFL) bilden zusammen die Fertigungskosten.", "correct": true },
+      { "text": "Material- und Fertigungskosten ergeben zusammen die Herstellkosten.", "correct": true },
+      { "text": "Verwaltungs- und Vertriebsgemeinkosten fließen nicht in die Selbstkosten ein.", "correct": false }
+    ],
+    "explanation": "Herstellkosten + Verwaltungsgemeinkosten (GKVW) + Vertriebsgemeinkosten (GKVT) + Sondereinzelkosten ergeben die Selbstkosten."
+  },
+  {
+    "id": "le3-mc-13",
+    "le": "LE3",
+    "topic": "Preisanalyse allgemein",
+    "type": "mc",
+    "question": "Warum ist die Preisanalyse laut Vorlesung eine \"anspruchsvolle Aufgabe\"?",
+    "options": [
+      { "text": "Preisentscheidungen sind in der Regel mit Unsicherheit behaftet.", "correct": true },
+      { "text": "Es stehen zahlreiche Quellen und Erhebungsverfahren zur Verfügung, die koordiniert werden müssen.", "correct": true },
+      { "text": "Preisentscheidungen sind grundsätzlich frei von Unsicherheit, da Kosten immer exakt bekannt sind.", "correct": false },
+      { "text": "Es müssen Daten zu Konkurrenz, Kunden und Kosten generiert werden.", "correct": true }
+    ],
+    "explanation": "Preisentscheidungen sind laut Vorlesung explizit mit Unsicherheit behaftet – auch Kosteninformationen sind nicht immer trivial zu ermitteln."
+  },
+  {
+    "id": "le3-mc-14",
+    "le": "LE3",
+    "topic": "Preispositionierung",
+    "type": "mc",
+    "question": "Welche Aussage zur Preispositionierung als strategischer Aufgabe trifft zu?",
+    "options": [
+      { "text": "Sie zielt langfristig auf eine stabile Marktstellung ab.", "correct": true },
+      { "text": "Märkte sind statisch, weshalb einmal gewählte Preispositionen nie angepasst werden müssen.", "correct": false },
+      { "text": "In vielen Märkten lässt sich eine Polarisierung in Hoch-/Höchstpreis- und Niedrig-/Niedrigstpreissegment beobachten.", "correct": true },
+      { "text": "Der Grundgedanke der Polarisierung geht auf Porter (1980) zurück.", "correct": true }
+    ],
+    "explanation": "Märkte sind dynamisch und erfordern je nach Branche eine Anpassung der Preisposition."
+  },
+  {
+    "id": "le3-open-01",
+    "le": "LE3",
+    "topic": "3K's der Preisanalyse",
+    "type": "open",
+    "question": "Nennen und erläutern Sie die \"3 K's\" der Preisanalyse.",
+    "points": 3,
+    "keyPoints": [
+      "Konkurrenzanalysen: Preise/Verhalten der Wettbewerber",
+      "Kundenanalysen: Kundenwert (customer value), WTP",
+      "Kostenanalysen: Selbstkosten als Basis für Preisuntergrenzen"
+    ],
+    "modelAnswer": "Die 3 K's sind Konkurrenzanalysen (Preissetzung und Verhalten der Wettbewerber), Kundenanalysen (Kundenwert/customer value und Zahlungsbereitschaft) und Kostenanalysen (Ermittlung der Selbstkosten zur Bestimmung von Preisuntergrenzen)."
+  },
+  {
+    "id": "le3-open-02",
+    "le": "LE3",
+    "topic": "Zuschlagskalkulation",
+    "type": "open",
+    "question": "Erläutern Sie die Zuschlagskalkulation zur Ermittlung des Preises und nennen Sie die zugehörige Formel.",
+    "points": 3,
+    "keyPoints": [
+      "Formel: pi = ki × (1 + g/100)",
+      "ki = Stück-/Selbstkosten, g = Gewinnzuschlag",
+      "Kostenbasiertes Verfahren, berücksichtigt keine Nachfrage"
+    ],
+    "modelAnswer": "Bei der Zuschlagskalkulation auf Vollkostenbasis wird der Preis als pi = ki × (1 + g/100) berechnet, wobei ki die Stück-/Selbstkosten und g den prozentualen Gewinnzuschlag darstellt. Vorteil: einfache Kostendeckung. Nachteil: die Nachfrage nach dem Produkt wird nicht berücksichtigt."
+  },
+  {
+    "id": "le3-open-03",
+    "le": "LE3",
+    "topic": "Preisstrategie-Elemente",
+    "type": "open",
+    "question": "Beschreiben Sie die 4 Elemente der Preisstrategie-Bestimmung.",
+    "points": 4,
+    "keyPoints": [
+      "Preispositionierung: Hoch-/Mittel-/Niedrigpreis, langfristige Marktstellung",
+      "Preissegmentierung: Zielgruppenbildung nach Preisverhalten",
+      "Preislinien-Konzept: Preisabstände/-struktur innerhalb einer Produktlinie",
+      "Preisdifferenzierung: unterschiedliche Preise für dasselbe Produkt nach Kriterien"
+    ],
+    "modelAnswer": "Die 4 Elemente sind: (1) Preispositionierung – Festlegung des Preisniveaus (Hoch-/Mittel-/Niedrigpreis) zur langfristigen Marktstellung; (2) Preissegmentierung – Bildung von Zielgruppen anhand ihres Preisverhaltens; (3) Preislinien-Konzept – Gestaltung von Preisabständen und Subventionierung innerhalb einer Produktlinie; (4) Preisdifferenzierung – unterschiedliche Preise für dasselbe Produkt nach räumlichen, zeitlichen oder zielgruppenbezogenen Kriterien."
+  },
+  {
+    "id": "le3-open-04",
+    "le": "LE3",
+    "topic": "Veblen-Effekt",
+    "type": "open",
+    "question": "Entwickeln Sie anhand des Veblen-Effekts eine Empfehlung für die Preisstrategie eines Luxusgüter-Herstellers.",
+    "points": 4,
+    "keyPoints": [
+      "Veblen-Effekt: Nachfrage steigt (statt zu sinken) bei steigenden Preisen im obersten Preissegment",
+      "Empfehlung: hoher Preis als Signal für Exklusivität/Prestige nutzen, nicht senken",
+      "Preissenkungen könnten Prestigewert und damit Nachfrage sogar verringern"
+    ],
+    "modelAnswer": "Da beim Veblen-Effekt die Nachfrage in obersten Preissegmenten mit steigendem Preis zunimmt (Geltungs-/Prestigekonsum), sollte ein Luxusgüter-Hersteller den hohen Preis bewusst als Statussignal einsetzen und von Preissenkungen absehen – eine Preissenkung würde den Prestigewert und damit potenziell die Nachfrage senken, statt sie zu erhöhen."
+  },
+  {
+    "id": "le3-open-05",
+    "le": "LE3",
+    "topic": "Preislinien-Konzept",
+    "type": "open",
+    "question": "Erläutern Sie den Unterschied zwischen Programmausgleich und Sukzessivausgleich im Preislinien-Konzept anhand von Beispielen.",
+    "points": 3,
+    "keyPoints": [
+      "Programmausgleich: Subventionierung zwischen Produkten im gleichen Programm (z.B. BMW 5er subventioniert 3er)",
+      "Sukzessivausgleich: Subventionierung von Erstgeschäften/Erstkunden (z.B. günstige Nespresso-Maschine, teurere Kapseln)",
+      "Beide zielen darauf ab, die Produktlinie insgesamt optimal zu positionieren"
+    ],
+    "modelAnswer": "Programmausgleich beschreibt die Subventionierung zwischen verschiedenen Produkten im selben Sortiment, z.B. wenn die BMW 5er-Reihe die 3er-Reihe quersubventioniert. Sukzessivausgleich bezieht sich auf die zeitliche Abfolge von Käufen desselben Kunden: Das Erstgeschäft wird günstig angeboten (z.B. Nespresso-Maschine für 149 EUR), während Folgekäufe (Kapseln) teurer sind und die Marge erwirtschaften."
+  },
+
+  {
+    "id": "le4-mc-01",
+    "le": "LE4",
+    "topic": "Preisdifferenzierung",
+    "type": "mc",
+    "question": "Welche der folgenden zählen zur direkten Preisdifferenzierung?",
+    "options": [
+      { "text": "Räumliche Differenzierung", "correct": true },
+      { "text": "Zeitliche Differenzierung", "correct": true },
+      { "text": "Zielgruppenbezogene Differenzierung", "correct": true },
+      { "text": "Rabatte", "correct": false }
+    ],
+    "explanation": "Rabatte, Lieferbedingungen und Zahlungsbedingungen gehören zur indirekten (konditionenpolitischen) Preisdifferenzierung."
+  },
+  {
+    "id": "le4-mc-02",
+    "le": "LE4",
+    "topic": "Preisdifferenzierung",
+    "type": "mc",
+    "question": "Welche der folgenden zählen zur indirekten Preisdifferenzierung?",
+    "options": [
+      { "text": "Lieferbedingungen", "correct": true },
+      { "text": "Zahlungsbedingungen", "correct": true },
+      { "text": "Rabatte", "correct": true },
+      { "text": "Geografische Differenzierung", "correct": false }
+    ],
+    "explanation": "Die geografische (räumliche) Differenzierung ist eine Form der direkten Preisdifferenzierung."
+  },
+  {
+    "id": "le4-mc-03",
+    "le": "LE4",
+    "topic": "Yield Management",
+    "type": "mc",
+    "question": "Welche Voraussetzungen begünstigen den Einsatz von Yield Management?",
+    "options": [
+      { "text": "Begrenzte bzw. feste Kapazitäten", "correct": true },
+      { "text": "Kapazität verfällt, wenn sie nicht in Anspruch genommen wird", "correct": true },
+      { "text": "Hohe variable Kosten bei geringen Fixkosten für Kapazitätserweiterung", "correct": false },
+      { "text": "Volatile Nachfrage", "correct": true }
+    ],
+    "explanation": "Yield Management setzt geringe variable Kosten und hohe Fixkosten für Kapazitätserweiterung voraus – nicht umgekehrt."
+  },
+  {
+    "id": "le4-mc-04",
+    "le": "LE4",
+    "topic": "Yield Management",
+    "type": "mc",
+    "question": "Welche Aussagen zum Yield Management treffen zu?",
+    "options": [
+      { "text": "Es ist eine Form der zeitlichen Preisdifferenzierung unter Berücksichtigung der Kapazitätsauslastung.", "correct": true },
+      { "text": "Preise werden dynamisch an die aktuelle Kapazitätsauslastung angepasst.", "correct": true },
+      { "text": "Es ist besonders relevant für Tourismus- und Transportunternehmen.", "correct": true },
+      { "text": "Es basiert stets auf statischen, langfristig festen Preisen für ganze Saisons.", "correct": false }
+    ],
+    "explanation": "Statische zeitliche Preisdifferenzierung (feste Saisonpreise) ist die Vorstufe – Yield Management zeichnet sich gerade durch die hohe Preisdynamik in Echtzeit aus."
+  },
+  {
+    "id": "le4-mc-05",
+    "le": "LE4",
+    "topic": "Treiber/Bremser Preisdifferenzierung",
+    "type": "mc",
+    "question": "Welche der folgenden wirken laut Vorlesung als \"Treiber\" der Preisdifferenzierung?",
+    "options": [
+      { "text": "Unterschiede im Kundennutzen", "correct": true },
+      { "text": "Isolierbarkeit der Teilmärkte", "correct": true },
+      { "text": "Restriktionen im Wettbewerbsrecht", "correct": false },
+      { "text": "Wettbewerbsdruck", "correct": true }
+    ],
+    "explanation": "Restriktionen im Wettbewerbsrecht sowie Kosten der Preisdifferenzierung und Stellenwert der Preisfairness wirken als \"Bremser\", nicht als Treiber."
+  },
+  {
+    "id": "le4-mc-06",
+    "le": "LE4",
+    "topic": "Preisfestlegungsverfahren",
+    "type": "mc",
+    "question": "Welche Aussagen zu den Verfahren der Preisfestlegung treffen zu?",
+    "options": [
+      { "text": "Cost-based Pricing: Vorteil Kostendeckung, Nachteil keine Berücksichtigung der Nachfrage.", "correct": true },
+      { "text": "Value-based Pricing: Grundlage ist der Wert der Leistung aus Kundensicht.", "correct": true },
+      { "text": "Competitor-based Pricing: funktioniert nur bei gegebener Markttransparenz.", "correct": true },
+      { "text": "Value-based Pricing berücksichtigt primär die Kostenstruktur des Anbieters.", "correct": false }
+    ],
+    "explanation": "Value-based Pricing orientiert sich am Kundenwert/Zahlungsbereitschaft, nicht primär an der Kostenstruktur."
+  },
+  {
+    "id": "le4-mc-07",
+    "le": "LE4",
+    "topic": "Submission Pricing",
+    "type": "mc",
+    "question": "Welche Aussagen zum \"Submission Pricing\" (Competitive Bidding) treffen zu?",
+    "options": [
+      { "text": "Es kommt häufig bei Ausschreibungen öffentlicher Einrichtungen zum Einsatz.", "correct": true },
+      { "text": "Bietverfahren sind in der Regel geheim.", "correct": true },
+      { "text": "Den Zuschlag erhält immer der Anbieter mit dem höchsten Angebotspreis.", "correct": false },
+      { "text": "Anbieter stehen vor einem Trade-off zwischen zu hohem Preis (kein Auftrag) und zu niedrigem Preis (geringerer Gewinn).", "correct": true }
+    ],
+    "explanation": "Den Zuschlag erhält das Unternehmen mit dem niedrigsten Preis für die ausgeschriebene Leistung, nicht dem höchsten."
+  },
+  {
+    "id": "le4-mc-08",
+    "le": "LE4",
+    "topic": "b2b-Preisfestlegung",
+    "type": "mc",
+    "question": "Welche Herausforderungen der Preisfestlegung im b2b-Bereich wurden genannt?",
+    "options": [
+      { "text": "Wegen der Individualität von Anlagen/Projekten liegt praktisch kein 'Marktpreis' vor.", "correct": true },
+      { "text": "Der Gesamtpreis muss mit Mitanbietern/Kooperationspartnern abgestimmt werden.", "correct": true },
+      { "text": "Preisdruck durch Kunden und Konkurrenz trifft alle Mitanbieter immer gleichmäßig.", "correct": false },
+      { "text": "Preisrisiken aus der Langfristigkeit des Projektgeschäfts müssen abgedeckt werden.", "correct": true }
+    ],
+    "explanation": "Preisdruck trifft Mitanbieter laut Vorlesung explizit nicht gleichmäßig – jeder versucht, den Druck auf die anderen abzuwälzen."
+  },
+  {
+    "id": "le4-mc-09",
+    "le": "LE4",
+    "topic": "Rabattarten",
+    "type": "mc",
+    "question": "Welche der folgenden Rabattarten wurden in der Vorlesung als Beispiele für Preisattraktionen genannt?",
+    "options": [
+      { "text": "Treuerabatt", "correct": true },
+      { "text": "Frühbezugsrabatt", "correct": true },
+      { "text": "Mengenrabatt", "correct": true },
+      { "text": "Inflationsrabatt", "correct": false }
+    ],
+    "explanation": "Genannt wurden u.a. Treue-, Frühbezugs-, Sonder-, Barzahlungs-, Mengen- und Aktionsrabatt. Ein \"Inflationsrabatt\" wurde nicht genannt."
+  },
+  {
+    "id": "le4-mc-10",
+    "le": "LE4",
+    "topic": "Externe Preisdurchsetzung b2b",
+    "type": "mc",
+    "question": "Welche Instrumente zur Preissicherung im b2b-Bereich wurden genannt?",
+    "options": [
+      { "text": "Festpreiseinschluss (Einpreisung künftiger Risiken)", "correct": true },
+      { "text": "Preisvorbehalt (Weitergabe von Kostensteigerungen)", "correct": true },
+      { "text": "Offene Abrechnung ('open book')", "correct": true },
+      { "text": "Preisbündelung", "correct": false }
+    ],
+    "explanation": "Preisbündelung ist ein Element der Preisfestlegung (LE5), kein Instrument zur externen Preissicherung im b2b."
+  },
+  {
+    "id": "le4-mc-11",
+    "le": "LE4",
+    "topic": "Big-Mac-Index",
+    "type": "mc",
+    "question": "Wofür dient der \"Big-Mac-Index\" als Beispiel in der Vorlesung?",
+    "options": [
+      { "text": "Räumliche (geografische) Preisdifferenzierung", "correct": true },
+      { "text": "Zeitliche Preisdifferenzierung", "correct": false },
+      { "text": "Yield Management", "correct": false },
+      { "text": "Preisbündelung", "correct": false }
+    ],
+    "explanation": "Der Big-Mac-Index vergleicht Preise desselben Produkts in unterschiedlichen Ländern – ein klassisches Beispiel für räumliche Preisdifferenzierung."
+  },
+  {
+    "id": "le4-mc-12",
+    "le": "LE4",
+    "topic": "Loyalitätspyramide",
+    "type": "mc",
+    "question": "Welche Stufen der \"Loyalitätspyramide\" wurden in der Vorlesung in dieser Reihenfolge genannt?",
+    "options": [
+      { "text": "Interessent -> Erstkäufer -> Wiederkäufer -> Stammkunde -> Fan", "correct": true },
+      { "text": "Erstkäufer -> Interessent -> Fan -> Stammkunde -> Wiederkäufer", "correct": false },
+      { "text": "Fan -> Stammkunde -> Wiederkäufer -> Erstkäufer -> Interessent", "correct": false },
+      { "text": "Interessent -> Fan -> Erstkäufer -> Stammkunde -> Wiederkäufer", "correct": false }
+    ],
+    "explanation": "Die korrekte Reihenfolge lautet: Interessent, Erstkäufer, Wiederkäufer, Stammkunde, Fan."
+  },
+  {
+    "id": "le4-mc-13",
+    "le": "LE4",
+    "topic": "Zeitliche Preisdifferenzierung",
+    "type": "mc",
+    "question": "Wie ordnet die Vorlesung folgende Beispiele bei einer Urlaubsbuchung ein?",
+    "options": [
+      { "text": "Frühbucherrabatt = Differenzierung nach Transaktionszeitpunkt", "correct": true },
+      { "text": "Haupt-/Nebensaison-Preise = Differenzierung nach Nutzungszeitpunkt", "correct": true },
+      { "text": "Frühbucherrabatt = Differenzierung nach Nutzungszeitpunkt", "correct": false },
+      { "text": "Haupt-/Nebensaison-Preise = zielgruppenbezogene Differenzierung", "correct": false }
+    ],
+    "explanation": "Der Frühbucherrabatt bezieht sich auf den Zeitpunkt des Vertragsabschlusses (Transaktion), Haupt-/Nebensaison auf den Zeitpunkt der Nutzung."
+  },
+  {
+    "id": "le4-mc-14",
+    "le": "LE4",
+    "topic": "Interne Preisdurchsetzung b2b",
+    "type": "mc",
+    "question": "Welche Einflussfaktoren des \"Preisdurchsetzungspotentials\" im Projektgeschäft wurden genannt?",
+    "options": [
+      { "text": "Anbieterbezogen: z.B. geringe Kapazitätsauslastung -> hoher Abschlussdruck", "correct": true },
+      { "text": "Projektbezogen: z.B. Wichtigkeit des Anbieters als 'key player'", "correct": true },
+      { "text": "Kundenbezogen: z.B. Kundenpräferenzen", "correct": true },
+      { "text": "Wetterbezogen: z.B. saisonale Wetterschwankungen", "correct": false }
+    ],
+    "explanation": "Genannt wurden anbieter-, projekt-, mitanbieter-, kunden- und konkurrenzbezogene Faktoren – kein wetterbezogener Faktor."
+  },
+  {
+    "id": "le4-mc-15",
+    "le": "LE4",
+    "topic": "Preisfestlegungselemente",
+    "type": "mc",
+    "question": "Welche der folgenden zählen zu den \"ausgewählten Elementen der Preisfestlegung\"?",
+    "options": [
+      { "text": "Festlegung der Preishöhe", "correct": true },
+      { "text": "Coupons", "correct": true },
+      { "text": "Bonusprogramme", "correct": true },
+      { "text": "Kundenscoringanalyse", "correct": false }
+    ],
+    "explanation": "Die Kunden-Scoringanalyse gehört zum Preiscontrolling (LE5), nicht zur Preisfestlegung."
+  },
+  {
+    "id": "le4-mc-16",
+    "le": "LE4",
+    "topic": "Preisdifferenzierung Zweck",
+    "type": "mc",
+    "question": "Wie ist \"Preisdifferenzierung\" laut Vorlesung definiert?",
+    "options": [
+      { "text": "Instrument der Marktbearbeitung, bei dem für dasselbe Produkt nach unterschiedlichen Merkmalen verschiedene Preise gefordert werden.", "correct": true },
+      { "text": "Ein Verfahren zur Ermittlung der Selbstkosten pro Stück.", "correct": false },
+      { "text": "Ein Verfahren, bei dem mehrere Produkte zu einem reduzierten Gesamtpreis kombiniert werden.", "correct": false },
+      { "text": "Die konditionenpolitische Preisdifferenzierung wird als direkte Preisdifferenzierung bezeichnet.", "correct": false }
+    ],
+    "explanation": "Konditionenpolitische Preisdifferenzierung (Rabatte etc.) wird als indirekte, nicht direkte, Preisdifferenzierung bezeichnet."
+  },
+  {
+    "id": "le4-open-01",
+    "le": "LE4",
+    "topic": "Preisdifferenzierung",
+    "type": "open",
+    "question": "Erläutern Sie den Unterschied zwischen direkter und indirekter Preisdifferenzierung anhand von je einem Beispiel.",
+    "points": 4,
+    "keyPoints": [
+      "Direkte Preisdifferenzierung: räumlich, zeitlich, zielgruppenbezogen (offen erkennbar unterschiedliche Preise)",
+      "Indirekte (konditionenpolitische) Preisdifferenzierung: Rabatte, Liefer-/Zahlungsbedingungen",
+      "Beispiel direkt: Studentenrabatt (zielgruppenbezogen)",
+      "Beispiel indirekt: Mengenrabatt"
+    ],
+    "modelAnswer": "Direkte Preisdifferenzierung liegt vor, wenn offen unterschiedliche Preise nach räumlichen, zeitlichen oder zielgruppenbezogenen Kriterien verlangt werden, z.B. ein Studententarif (zielgruppenbezogen). Indirekte (konditionenpolitische) Preisdifferenzierung erfolgt über Konditionen wie Rabatte, Liefer- oder Zahlungsbedingungen, z.B. ein Mengenrabatt bei größerer Abnahmemenge."
+  },
+  {
+    "id": "le4-open-02",
+    "le": "LE4",
+    "topic": "Yield Management",
+    "type": "open",
+    "question": "Was ist Yield Management, und welche Voraussetzungen müssen für seinen erfolgreichen Einsatz gegeben sein (nennen Sie mind. 3)?",
+    "points": 4,
+    "keyPoints": [
+      "Yield Management = zeitliche Preisdifferenzierung mit Berücksichtigung der Kapazitätsauslastung, dynamische Preisanpassung in Echtzeit",
+      "Voraussetzung: begrenzte/feste Kapazitäten",
+      "Voraussetzung: Kapazität verfällt bei Nichtinanspruchnahme",
+      "Voraussetzung: geringe variable Kosten, hohe Fixkosten für Kapazitätserweiterung, volatile Nachfrage, gute Informationssysteme"
+    ],
+    "modelAnswer": "Yield Management ist eine Form der zeitlichen Preisdifferenzierung, bei der Preise dynamisch und in Echtzeit an die aktuelle Kapazitätsauslastung angepasst werden (z.B. mittels Prognose-/Optimierungssoftware). Voraussetzungen sind u.a.: begrenzte/feste Kapazitäten, verfallende Kapazität bei Nichtnutzung, geringe variable Kosten bei hohen Fixkosten für Kapazitätserweiterung, volatile Nachfrage und hochentwickelte Informationssysteme."
+  },
+  {
+    "id": "le4-open-03",
+    "le": "LE4",
+    "topic": "Preisfestlegungsverfahren",
+    "type": "open",
+    "question": "Vergleichen Sie Cost-based, Value-based und Competitor-based Pricing hinsichtlich ihrer jeweiligen Vor- und Nachteile.",
+    "points": 5,
+    "keyPoints": [
+      "Cost-based: Grundlage Kosten, Pro Kostendeckung, Contra keine Nachfrageberücksichtigung",
+      "Value-based: Grundlage customer value, Pro absatzoptimale Preisfindung, Contra Nachfrage schwer bestimmbar (z.B. bei Innovationen)",
+      "Competitor-based: Grundlage Wettbewerberpreise, Pro funktioniert bei unklarer Kostenstruktur, Contra nur bei Markttransparenz nutzbar"
+    ],
+    "modelAnswer": "Cost-based Pricing kalkuliert auf Basis der eigenen Kosten (Vorteil: Kostendeckung gesichert; Nachteil: Nachfrage bleibt unberücksichtigt). Value-based Pricing orientiert sich am wahrgenommenen Kundenwert (Vorteil: absatzoptimale Preisfindung; Nachteil: Nachfrage insbesondere bei radikalen Innovationen schwer zu schätzen). Competitor-based Pricing orientiert sich an Wettbewerberpreisen (Vorteil: funktioniert auch bei unklarer eigener Kostenstruktur; Nachteil: setzt Markttransparenz voraus)."
+  },
+  {
+    "id": "le4-open-04",
+    "le": "LE4",
+    "topic": "Submission Pricing",
+    "type": "open",
+    "question": "Beschreiben Sie das Prinzip des \"Submission Pricing\" im Projektgeschäft (b2b).",
+    "points": 4,
+    "keyPoints": [
+      "Wird v.a. bei Ausschreibungen genutzt, Anbieter reichen geheimes Angebot ein",
+      "Zuschlag erhält Anbieter mit niedrigstem Preis",
+      "Trade-off: zu hoher Preis -> kein Auftrag; zu niedriger Preis -> geringerer Gewinn/Verlust",
+      "Entscheidungstheoretische Modelle schätzen Zuschlagswahrscheinlichkeiten zur Ermittlung des optimalen Angebotspreises (max. erwarteter Deckungsbeitrag)"
+    ],
+    "modelAnswer": "Beim Submission Pricing (Competitive Bidding) reichen Anbieter geheime Angebote für ein definiertes Leistungsbündel ein; den Zuschlag erhält der Anbieter mit dem niedrigsten Preis. Anbieter stehen vor einem Trade-off zwischen zu hohem Preis (Verlust des Auftrags) und zu niedrigem Preis (geringerer Gewinn). Entscheidungstheoretisch orientierte Modelle schätzen Zuschlagswahrscheinlichkeiten für alternative Angebotspreise, um den Preis mit dem maximalen erwarteten Deckungsbeitrag zu ermitteln."
+  },
+  {
+    "id": "le4-open-05",
+    "le": "LE4",
+    "topic": "Bonusprogramme/CRM",
+    "type": "open",
+    "question": "Entwickeln Sie ein Konzept für ein Bonusprogramm (CRM) für ein Unternehmen Ihrer Wahl, und erläutern Sie, wie es Kunden entlang der \"Loyalitätspyramide\" führen könnte.",
+    "points": 5,
+    "keyPoints": [
+      "Loyalitätspyramide: Interessent -> Erstkäufer -> Wiederkäufer -> Stammkunde -> Fan",
+      "Anreize je Stufe: Angebot/Anreiz (Interessent->Erstkäufer), Begeisterung/Motivation (Wiederkäufer), Angebot/Status (Stammkunde->Fan)",
+      "CRM basiert auf Kundenlebenszyklus-Gedanken, persönlich/direkt/dialogorientiert",
+      "Konkretes Beispiel mit Maßnahmen je Phase (z.B. Willkommensbonus, Punktesystem, VIP-Status)"
+    ],
+    "modelAnswer": "Ein Bonusprogramm sollte Kunden entlang der Loyalitätspyramide begleiten: Interessenten werden über einen Erstkauf-Anreiz (z.B. Willkommensrabatt) zu Erstkäufern; durch Begeisterung (z.B. Punktesammelsystem, personalisierte Angebote) werden sie zu Wiederkäufern; über Status- und Community-Elemente (z.B. VIP-Stufen, exklusive Events) werden sie zu Stammkunden und schließlich zu Markenfans (Brand Advocates), die aktiv weiterempfehlen. Das Programm sollte dabei dem CRM-Grundgedanken folgen: persönlich, direkt und dialogorientiert, basierend auf dem Kundenlebenszyklus."
+  },
+  {
+    "id": "le4-open-06",
+    "le": "LE4",
+    "topic": "Treiber/Bremser Preisdifferenzierung",
+    "type": "open",
+    "question": "Nennen Sie je 3 Treiber und Bremser der Preisdifferenzierung.",
+    "points": 4,
+    "keyPoints": [
+      "Treiber: Unterschiede im Kundennutzen, Isolierbarkeit der Teilmärkte, Wettbewerbsdruck, inflexible Kapazitäten",
+      "Bremser: Restriktionen im Wettbewerbsrecht, Kosten der Preisdifferenzierung, Stellenwert der Preisfairness"
+    ],
+    "modelAnswer": "Treiber der Preisdifferenzierung sind z.B. Unterschiede im Kundennutzen, die Isolierbarkeit der Teilmärkte und Wettbewerbsdruck. Bremser sind z.B. Restriktionen im Wettbewerbsrecht, die Kosten der Preisdifferenzierung selbst sowie der Stellenwert der Preisfairness bei Kunden."
+  },
+
+  {
+    "id": "le5-mc-01",
+    "le": "LE5",
+    "topic": "Preisbündelung",
+    "type": "mc",
+    "question": "Welche Aussagen zur Preisbündelung treffen zu?",
+    "options": [
+      { "text": "Mehrere Produkte werden kombiniert und zu einem reduzierten Preis angeboten.", "correct": true },
+      { "text": "Ziel ist es u.a., schwerer verkäufliche Produkte mit gut verkäuflichen zu kombinieren.", "correct": true },
+      { "text": "Sie bezieht sich ausschließlich auf b2b-Geschäfte.", "correct": false },
+      { "text": "Sie soll das Beste aus dem Kauf des Kunden herausholen.", "correct": true }
+    ],
+    "explanation": "Preisbündelung ist ein allgemeines Konzept der Preisfestlegung, nicht auf b2b beschränkt."
+  },
+  {
+    "id": "le5-mc-02",
+    "le": "LE5",
+    "topic": "Interne Preisdurchsetzung",
+    "type": "mc",
+    "question": "Welche der folgenden \"Rollen\" der internen Preisdurchsetzung wurden genannt?",
+    "options": [
+      { "text": "Preisfinder", "correct": true },
+      { "text": "Preisdurchsetzer", "correct": true },
+      { "text": "Preishüter", "correct": true },
+      { "text": "Preisanalyst", "correct": false }
+    ],
+    "explanation": "Die 4 Rollen: Preisfinder, -durchsetzer, -hüter, -trainer."
+  },
+  {
+    "id": "le5-mc-03",
+    "le": "LE5",
+    "topic": "Externe Preisdurchsetzung",
+    "type": "mc",
+    "question": "Welche Instrumente/Konzepte der externen Preisdurchsetzung wurden genannt?",
+    "options": [
+      { "text": "Preiswerbung", "correct": true },
+      { "text": "Value Selling (v.a. im b2b-Bereich)", "correct": true },
+      { "text": "Multi-Channel-Pricing", "correct": true },
+      { "text": "Preisschwelleneffekt", "correct": false }
+    ],
+    "explanation": "Der Preisschwelleneffekt gehört zur Preiswahrnehmung (LE2), nicht zur externen Preisdurchsetzung."
+  },
+  {
+    "id": "le5-mc-04",
+    "le": "LE5",
+    "topic": "Preiscontrolling Elemente",
+    "type": "mc",
+    "question": "Welche der folgenden zählen zu den Elementen des Preiscontrollings?",
+    "options": [
+      { "text": "Kunden-Deckungsbeitragsrechnung", "correct": true },
+      { "text": "Kunden-Paretoanalyse", "correct": true },
+      { "text": "Kunden-Scoringanalyse (RFM-Methode)", "correct": true },
+      { "text": "Kunden-Segmentierungsanalyse nach Preisverhalten", "correct": false }
+    ],
+    "explanation": "Die preisverhaltensbezogene Segmentierung ist Teil der Preisstrategie (LE3: Preissegmentierung), nicht des Preiscontrollings."
+  },
+  {
+    "id": "le5-mc-05",
+    "le": "LE5",
+    "topic": "Pareto-/ABC-Analyse",
+    "type": "mc",
+    "question": "Welche Aussage zur Kunden-Paretoanalyse (ABC-Analyse) trifft zu?",
+    "options": [
+      { "text": "A-Kunden erzielen den größten kumulierten Umsatzanteil bei vergleichsweise kleinem Kundenanteil.", "correct": true },
+      { "text": "Der 'kumulierte Umsatzanteil' kann auch durch den Kunden-Deckungsbeitrag ersetzt werden.", "correct": true },
+      { "text": "C-Kunden erzielen typischerweise den größten Anteil am Gesamtumsatz.", "correct": false },
+      { "text": "Die Analyse unterscheidet ausschließlich zwischen A- und B-Kunden.", "correct": false }
+    ],
+    "explanation": "Die Analyse unterscheidet A-, B- und C-Kunden; C-Kunden tragen typischerweise nur wenig zum Gesamtumsatz bei."
+  },
+  {
+    "id": "le5-mc-06",
+    "le": "LE5",
+    "topic": "Skalenniveaus",
+    "type": "mc",
+    "question": "Welche Zuordnung von Skalenniveau zu Beschreibung ist korrekt?",
+    "options": [
+      { "text": "Nominalskala: Zuordnung zu Merkmalsausprägungen ohne Rangfolge", "correct": true },
+      { "text": "Ordinalskala: Rangreihe ohne feste Abstände zwischen Messwerten", "correct": true },
+      { "text": "Verhältnisskala: Rangreihe mit festen Abständen und eindeutigem Nullpunkt", "correct": true },
+      { "text": "Intervallskala: Zuordnung zu Merkmalsausprägungen ohne feste Abstände", "correct": false }
+    ],
+    "explanation": "Die Intervallskala ist eine Rangreihe MIT festen Abständen zwischen den Messwerten (aber ohne eindeutigen Nullpunkt)."
+  },
+  {
+    "id": "le5-mc-07",
+    "le": "LE5",
+    "topic": "Gründe für Preissenkungen",
+    "type": "mc",
+    "question": "Welche Gründe für Preissenkungen wurden genannt?",
+    "options": [
+      { "text": "Umsatz erhöhen", "correct": true },
+      { "text": "Überkapazitäten auslasten", "correct": true },
+      { "text": "Marktanteile verteidigen", "correct": true },
+      { "text": "Preisimage als Prestigefaktor stärken", "correct": false }
+    ],
+    "explanation": "Ein starkes Preisimage/Prestige spricht eher für eine Hoch-/Premiumpreisstrategie (Veblen-Effekt), nicht für Preissenkungen."
+  },
+  {
+    "id": "le5-mc-08",
+    "le": "LE5",
+    "topic": "Effekte von Preissenkungen",
+    "type": "mc",
+    "question": "Welche Effekte von Preissenkungen wurden genannt?",
+    "options": [
+      { "text": "Verstärkter Preiswettbewerb", "correct": true },
+      { "text": "Mögliche Imageverluste", "correct": true },
+      { "text": "Veränderte Kooperationsbereitschaft von Handelspartnern", "correct": true },
+      { "text": "Automatischer Anstieg der Kundenzahlungsbereitschaft (WTP)", "correct": false }
+    ],
+    "explanation": "Ein automatischer Anstieg der WTP durch Preissenkungen wurde nicht als Effekt genannt – im Gegenteil, Preissenkungen können sogar die Qualitätswahrnehmung verschlechtern."
+  },
+  {
+    "id": "le5-mc-09",
+    "le": "LE5",
+    "topic": "Skimming vs. Penetration",
+    "type": "mc",
+    "question": "Welche Aussagen zur Skimmingstrategie treffen zu?",
+    "options": [
+      { "text": "Relativ hoher Einführungspreis, um hohe Zahlungsbereitschaft von Meinungsführern/Early Adoptern abzuschöpfen.", "correct": true },
+      { "text": "Der Preis wird im Zeitverlauf schrittweise reduziert.", "correct": true },
+      { "text": "Typisches Anwendungsgebiet sind Versorgungsunternehmen wie Stromanbieter.", "correct": false },
+      { "text": "Zu Beginn ist der Marktanteil klein (exklusive Kundschaft).", "correct": true }
+    ],
+    "explanation": "Versorgungsunternehmen (Strom, Telefonverträge) sind typische Anwendungsgebiete der Penetrationsstrategie, nicht der Skimmingstrategie."
+  },
+  {
+    "id": "le5-mc-10",
+    "le": "LE5",
+    "topic": "Skimming vs. Penetration",
+    "type": "mc",
+    "question": "Welche Aussagen zur Penetrationsstrategie treffen zu?",
+    "options": [
+      { "text": "Sehr niedriger Einführungspreis, teils bis zu 0 EUR bei hohen Wechselkosten.", "correct": true },
+      { "text": "Der Preis wird im Zeitverlauf schrittweise gesteigert.", "correct": true },
+      { "text": "Ziel ist ein möglichst hoher Marktanteil in kurzer Zeit.", "correct": true },
+      { "text": "Typisches Anwendungsgebiet sind Medikamente mit Monopolstellung.", "correct": false }
+    ],
+    "explanation": "Medikamente mit Monopolstellung sind ein typisches Beispiel für die Skimmingstrategie, nicht die Penetrationsstrategie."
+  },
+  {
+    "id": "le5-mc-11",
+    "le": "LE5",
+    "topic": "Innovative Konzepte",
+    "type": "mc",
+    "question": "Was versteht man unter \"Dynamic Pricing\"?",
+    "options": [
+      { "text": "Preise werden permanent, oft maschinell via KI-Algorithmen, an die aktuelle Markt-/Kundensituation angepasst.", "correct": true },
+      { "text": "Ein Festpreis, der die unbegrenzte Nutzung von Produkten erlaubt.", "correct": false },
+      { "text": "Ein Preismechanismus, bei dem der Käufer dem Verkäufer ein Preisgebot nennt.", "correct": false },
+      { "text": "Eine Auktionsform, bei der der Zweithöchstbietende gewinnt.", "correct": false }
+    ],
+    "explanation": "Option 2 = Flatrate, Option 3 = Reverse Pricing, Option 4 ist keine reale Auktionsform (beim Zweitpreis-Modell gewinnt der Höchstbietende, zahlt aber den zweithöchsten Preis)."
+  },
+  {
+    "id": "le5-mc-12",
+    "le": "LE5",
+    "topic": "Auktionsmodelle",
+    "type": "mc",
+    "question": "Welche Aussagen zu Auktionsmodellen treffen zu?",
+    "options": [
+      { "text": "Beim Erstpreis-Auktionsmodell zahlt der Höchstbietende genau das, was er geboten hat.", "correct": true },
+      { "text": "Beim Zweitpreis-Auktionsmodell gewinnt der Höchstbietende, zahlt aber den zweithöchsten Preis.", "correct": true },
+      { "text": "Beim Zweitpreis-Modell gewinnt automatisch der Zweitbietende.", "correct": false },
+      { "text": "Beide Modelle basieren auf dem 'Auktionsprinzip' zur finalen Preisfestlegung.", "correct": true }
+    ],
+    "explanation": "Beim Zweitpreismodell gewinnt weiterhin der Höchstbietende – er zahlt lediglich einen anderen (den zweithöchsten) Preis."
+  },
+  {
+    "id": "le5-mc-13",
+    "le": "LE5",
+    "topic": "Reverse Pricing",
+    "type": "mc",
+    "question": "Was versteht man unter \"Reverse Pricing\"?",
+    "options": [
+      { "text": "Der Käufer nennt dem Verkäufer Preisgebote, zu denen er kaufbereit ist.", "correct": true },
+      { "text": "Priceline ist ein prominenter Anbieter dieses Preismechanismus.", "correct": true },
+      { "text": "Der Verkäufer nennt dem Käufer klassisch den Preis, keine Umkehr der Rollen.", "correct": false },
+      { "text": "Es wird v.a. im Flugverkauf eingesetzt.", "correct": true }
+    ],
+    "explanation": "Reverse Pricing kehrt die klassische Rollenverteilung explizit um: der Käufer schlägt den Preis vor, nicht der Verkäufer."
+  },
+  {
+    "id": "le5-mc-14",
+    "le": "LE5",
+    "topic": "Flatrate vs. Pay-per-use",
+    "type": "mc",
+    "question": "Welche Aussagen zu Flatrate und Pay-per-use treffen zu?",
+    "options": [
+      { "text": "Flatrate ist ein Fest-/Pauschalpreis für unbegrenzte Nutzung.", "correct": true },
+      { "text": "Pay-per-use bedeutet: je mehr Nutzung, desto höher die Rechnung.", "correct": true },
+      { "text": "Strom-/Wasseranbieter sind typische Beispiele für Pay-per-use.", "correct": true },
+      { "text": "Flatrate ist grundsätzlich nutzungsabhängig.", "correct": false }
+    ],
+    "explanation": "Flatrate ist gerade NICHT nutzungsabhängig – es handelt sich um einen Pauschalpreis unabhängig von der tatsächlichen Nutzung."
+  },
+  {
+    "id": "le5-mc-15",
+    "le": "LE5",
+    "topic": "Sharing Economy",
+    "type": "mc",
+    "question": "Was ist das Grundprinzip der \"Sharing Economy\"?",
+    "options": [
+      { "text": "Besitz statt Eigentum – gemeinschaftliche Nutzung von Gütern durch Teilen, Tauschen, Leihen, Mieten oder Schenken.", "correct": true },
+      { "text": "Ein durch den Verkäufer zu zahlender Preis für Güter/Dienstleistungen.", "correct": false },
+      { "text": "Ein Fest-/Pauschalpreis für unbegrenzte Nutzung.", "correct": false },
+      { "text": "Ein Kundenakquisitionsmodell mit kostenloser Testversion.", "correct": false }
+    ],
+    "explanation": "Option 2 beschreibt Negativpreise, Option 3 die Flatrate, Option 4 Gratis-Testversionen."
+  },
+  {
+    "id": "le5-mc-16",
+    "le": "LE5",
+    "topic": "Negative Preise",
+    "type": "mc",
+    "question": "Wann entstehen laut Vorlesung negative Strompreise?",
+    "options": [
+      { "text": "Wenn das Angebot die Nachfrage übersteigt und der Überschuss nicht exportiert werden kann.", "correct": true },
+      { "text": "Wenn die Nachfrage das Angebot deutlich übersteigt.", "correct": false },
+      { "text": "Wenn Käufer beim Kauf an der Strombörse dafür bezahlt werden, statt zu zahlen.", "correct": true },
+      { "text": "Wenn Kunden eine Flatrate für Strom abschließen.", "correct": false }
+    ],
+    "explanation": "Negative Preise entstehen bei Angebotsüberschuss – die Definitionen treffen dann teils sogar zu (der Käufer wird bezahlt)."
+  },
+  {
+    "id": "le5-mc-17",
+    "le": "LE5",
+    "topic": "Wahre Preise/Wahre Kosten",
+    "type": "mc",
+    "question": "Was versteht man unter dem Konzept \"Wahre Preise, wahre Kosten\"?",
+    "options": [
+      { "text": "Ökologische und soziale Folgekosten werden als externe Kosten in den Produktpreis eingerechnet.", "correct": true },
+      { "text": "Nur direkte Produktionskosten fließen in den Preis ein.", "correct": false },
+      { "text": "Externe Kosten werden explizit ausgeklammert, um den Preis niedrig zu halten.", "correct": false },
+      { "text": "Das Konzept berücksichtigt neben direkten auch gesamtgesellschaftliche Kosten.", "correct": true }
+    ],
+    "explanation": "Kernidee ist gerade die Einbeziehung externer (ökologischer/sozialer) Kosten zusätzlich zu den direkten Produktionskosten."
+  },
+  {
+    "id": "le5-mc-18",
+    "le": "LE5",
+    "topic": "Gratis Testversionen",
+    "type": "mc",
+    "question": "Welche Aussage zu \"Gratis Testversionen\" trifft zu?",
+    "options": [
+      { "text": "Sie sind ein traditionelles Kundenakquisitionsmodell.", "correct": true },
+      { "text": "Kunden können ein Produkt/eine Dienstleistung vor dem Kauf testen.", "correct": true },
+      { "text": "Sie werden auch bei Streamingdiensten in ähnlicher Form eingesetzt.", "correct": true },
+      { "text": "Sie sind eine Form der Auktion.", "correct": false }
+    ],
+    "explanation": "Gratis Testversionen sind ein Akquisitionsmodell, keine Auktionsform."
+  },
+  {
+    "id": "le5-mc-19",
+    "le": "LE5",
+    "topic": "10 Innovative Konzepte",
+    "type": "mc",
+    "question": "Welche der folgenden zählen zu den \"10 Innovativen Konzepten im Preismanagement\" aus der Vorlesung?",
+    "options": [
+      { "text": "Dynamic Pricing", "correct": true },
+      { "text": "Reverse Pricing", "correct": true },
+      { "text": "Skimmingstrategie", "correct": false },
+      { "text": "Pay-per-use", "correct": true }
+    ],
+    "explanation": "Die Skimmingstrategie gehört zur Preisanpassung im Produktlebenszyklus (4.6), nicht zu den 10 innovativen Konzepten (Dynamic Pricing, Bonusprogramme, Auktionen, Reverse Pricing, Flatrate, Pay-per-use, Gratis-Testversionen, Sharing Economy, Negative Preise, Wahre Preise/Kosten)."
+  },
+  {
+    "id": "le5-mc-20",
+    "le": "LE5",
+    "topic": "Preisdurchsetzung allgemein",
+    "type": "mc",
+    "question": "Welche Aussagen zur Preisdurchsetzung im Allgemeinen treffen zu?",
+    "options": [
+      { "text": "Sie soll sicherstellen, dass festgelegte Preise tatsächlich akzeptiert werden.", "correct": true },
+      { "text": "Sie umfasst sowohl interne als auch externe Aspekte.", "correct": true },
+      { "text": "Sie endet mit der reinen Festlegung der Preishöhe.", "correct": false },
+      { "text": "Multi-Channel-Pricing wird bei Nutzung verschiedener Vertriebskanäle relevant.", "correct": true }
+    ],
+    "explanation": "Preisdurchsetzung setzt gerade dort an, wo die reine Preisfestlegung endet – die Umsetzung am Markt ist eine eigene Herausforderung."
+  },
+  {
+    "id": "le5-open-01",
+    "le": "LE5",
+    "topic": "Preisbündelung",
+    "type": "open",
+    "question": "Was versteht man unter Preisbündelung, und welchen Zweck verfolgt sie? Geben Sie ein Beispiel.",
+    "points": 3,
+    "keyPoints": [
+      "Kombination mehrerer Produkte zu einem reduzierten Gesamtpreis",
+      "Zweck: schwerer verkäufliche Produkte mit gut verkäuflichen kombinieren",
+      "Beispiel: Software-Suite, Fast-Food-Menü"
+    ],
+    "modelAnswer": "Bei der Preisbündelung werden mehrere Produkte kombiniert und zu einem gegenüber der Einzelpreissumme reduzierten Gesamtpreis angeboten. Zweck ist es, das Beste aus dem Kundenkauf herauszuholen und schwerer verkäufliche Produkte mit Produkten hoher Verkaufswahrscheinlichkeit zu kombinieren (z.B. ein Fast-Food-Menü aus Burger, Pommes und Getränk)."
+  },
+  {
+    "id": "le5-open-02",
+    "le": "LE5",
+    "topic": "Interne Preisdurchsetzung",
+    "type": "open",
+    "question": "Nennen und erläutern Sie die 4 Rollen der internen Preisdurchsetzung.",
+    "points": 4,
+    "keyPoints": [
+      "Preisfinder: findet/entwickelt Preise",
+      "Preisdurchsetzer: setzt Preise gegenüber Kunden/Markt durch",
+      "Preishüter: überwacht/hütet Preise und Preissysteme",
+      "Preistrainer: trainiert andere Mitarbeiter in Preiskompetenzfragen"
+    ],
+    "modelAnswer": "Die 4 Rollen sind: Preisfinder (findet/entwickelt Preise), Preisdurchsetzer (setzt Preise gegenüber Markt/Kunden durch), Preishüter (überwacht/schützt Preise und Preissysteme vor unerwünschten Abweichungen) und Preistrainer (schult andere Mitarbeiter/Manager in Preiskompetenzfragen)."
+  },
+  {
+    "id": "le5-open-03",
+    "le": "LE5",
+    "topic": "Preiscontrolling",
+    "type": "open",
+    "question": "Erläutern Sie 3 Elemente des Preiscontrollings.",
+    "points": 4,
+    "keyPoints": [
+      "Kunden-Deckungsbeitragsrechnung: Ermittlung des Beitrags einzelner Kunden zum Gewinn",
+      "Kunden-Paretoanalyse (ABC-Analyse): Anteil A-/B-/C-Kunden am kumulierten Umsatz/Deckungsbeitrag",
+      "Kunden-Portfolioanalyse: Bewertung von Kundenattraktivität",
+      "Kunden-Scoringanalyse/RFM-Methode: eindimensionaler Score pro Kunde aus mehreren KPIs"
+    ],
+    "modelAnswer": "Die Kunden-Deckungsbeitragsrechnung ermittelt den Gewinnbeitrag einzelner Kunden. Die Kunden-Paretoanalyse (ABC-Analyse) zeigt, dass eine kleine Gruppe (A-Kunden) meist einen großen Anteil am kumulierten Umsatz/Deckungsbeitrag erwirtschaftet. Die Kunden-Scoringanalyse (z.B. RFM-Methode) verdichtet mehrere kundenbezogene KPIs zu einem eindimensionalen Score pro Kunde, um Kunden nach Wertigkeit zu ranken."
+  },
+  {
+    "id": "le5-open-04",
+    "le": "LE5",
+    "topic": "Skimming vs. Penetration",
+    "type": "open",
+    "question": "Vergleichen Sie die Skimmingstrategie mit der Penetrationsstrategie hinsichtlich Einführungspreis, Preisverlauf und typischer Anwendungsgebiete.",
+    "points": 5,
+    "keyPoints": [
+      "Skimming: hoher Einführungspreis, wird im Zeitverlauf gesenkt, Anwendung z.B. Spielekonsolen, Mode, Medikamente (Monopol)",
+      "Penetration: niedriger (teils 0€) Einführungspreis, wird im Zeitverlauf erhöht, Anwendung z.B. Versorgungsunternehmen, Abo-Modelle",
+      "Beide sind 'dynamische' Strategien, da sich der Preis über den Produktlebenszyklus ändert"
+    ],
+    "modelAnswer": "Bei der Skimmingstrategie wird ein relativ hoher Einführungspreis gewählt, um die hohe Zahlungsbereitschaft von Early Adopters abzuschöpfen; der Preis wird im Zeitverlauf gesenkt, da Produktionskosten sinken und Wettbewerb zunimmt (Anwendung z.B. bei Spielekonsolen, Mode, patentgeschützten Medikamenten). Bei der Penetrationsstrategie wird ein sehr niedriger Einführungspreis (teils 0 EUR) gewählt, um schnell hohen Marktanteil und Kundenbindung zu erreichen; der Preis wird danach schrittweise erhöht (Anwendung z.B. bei Versorgungsunternehmen oder Abo-Modellen mit Folgekäufen)."
+  },
+  {
+    "id": "le5-open-05",
+    "le": "LE5",
+    "topic": "Dynamic Pricing",
+    "type": "open",
+    "question": "Entwickeln Sie für ein Unternehmen Ihrer Wahl ein Konzept, wie es \"Dynamic Pricing\" sinnvoll einsetzen könnte, und nennen Sie die dafür relevanten Einflussfaktoren.",
+    "points": 5,
+    "keyPoints": [
+      "Dynamic Pricing = permanente, oft KI-gestützte Preisanpassung an aktuelle Markt-/Kundensituation",
+      "Einflussfaktoren: Wettbewerbspreise, externe Faktoren (z.B. Wetter), kundenbezogene Aspekte (Gerät, Wohnort, path-to-purchase)",
+      "Konkretes Beispiel mit Nutzung mind. 2 Faktoren"
+    ],
+    "modelAnswer": "Ein Beispiel wäre ein Online-Reiseanbieter, der Flugpreise mittels KI-Algorithmus permanent an Wettbewerbspreise, Nachfrageschwankungen (z.B. Ferienzeiten), Kapazitätsauslastung und ggf. kundenbezogene Faktoren (z.B. genutztes Endgerät, Wohnort) anpasst. Relevante Einflussfaktoren sind dabei Wettbewerbspreise, externe Faktoren wie Wetter oder Saison sowie kundenbezogene Aspekte wie path-to-purchase-Daten."
+  },
+  {
+    "id": "le5-open-06",
+    "le": "LE5",
+    "topic": "Auktionsmodelle",
+    "type": "open",
+    "question": "Erläutern Sie den Unterschied zwischen Erstpreis- und Zweitpreisauktion.",
+    "points": 3,
+    "keyPoints": [
+      "Erstpreisauktion: Höchstbietender gewinnt und zahlt genau das gebotene (höchste) Gebot",
+      "Zweitpreisauktion: Höchstbietender gewinnt weiterhin, zahlt aber nur den zweithöchsten gebotenen Preis"
+    ],
+    "modelAnswer": "Bei der Erstpreis-Auktion gewinnt der Höchstbietende und zahlt exakt den von ihm gebotenen (höchsten) Preis. Bei der Zweitpreis-Auktion gewinnt ebenfalls der Höchstbietende, er zahlt jedoch nur den zweithöchsten gebotenen Preis."
+  },
+  {
+    "id": "le5-open-07",
+    "le": "LE5",
+    "topic": "RFM-Methode",
+    "type": "open",
+    "question": "Wofür steht die Abkürzung \"RFM\" in der RFM-Methode, und warum eignet sie sich für das Preiscontrolling?",
+    "points": 3,
+    "keyPoints": [
+      "R = Recency (Aktualität des letzten Kaufs)",
+      "F = Frequency (Kaufhäufigkeit)",
+      "M = Monetary (Umsatz-/Wertbeitrag des Kunden)",
+      "Eignung: verdichtet mehrere KPIs zu einem einfachen, handhabbaren Score zur Kundenbewertung/-priorisierung"
+    ],
+    "modelAnswer": "RFM steht für Recency (wie kürzlich hat der Kunde zuletzt gekauft), Frequency (wie häufig kauft er) und Monetary (wie hoch ist sein Umsatzbeitrag). Die Methode eignet sich fürs Preiscontrolling, weil sie mit wenigen, leicht verfügbaren Kennzahlen einen handhabbaren Gesamt-Score pro Kunde bildet, anhand dessen Kunden priorisiert und gezielt (z.B. mit Preisaktionen) angesprochen werden können. Hinweis: Diese Definition wurde in der Vorlesung als Rechercheaufgabe gestellt und nicht wörtlich vorgegeben – sie basiert auf gängigem Marketingwissen."
+  },
+
+  {
+    "id": "le6-mc-01",
+    "le": "LE6",
+    "topic": "Klausurformat",
+    "type": "mc",
+    "question": "Welche Aussagen zum Klausurformat treffen laut der abschließenden Zusammenfassung zu?",
+    "options": [
+      { "text": "60 Minuten Bearbeitungszeit, davon je ca. 30 Minuten für MC- und offene Fragen.", "correct": true },
+      { "text": "15 MC-Fragen à 2 Punkte = 30 Punkte gesamt für den MC-Teil.", "correct": true },
+      { "text": "MC-Fragen sind reine Single-Choice-Fragen mit nur einer richtigen Antwort.", "correct": false },
+      { "text": "Bei MC-Fragen gilt ein '0/2'-Prinzip: volle Punktzahl nur bei komplett korrekter Antwort.", "correct": true }
+    ],
+    "explanation": "Laut Beispielklausur können bei MC-Fragen eine ODER MEHRERE Antworten richtig sein – es handelt sich nicht um reine Single-Choice-Fragen."
+  },
+  {
+    "id": "le6-mc-02",
+    "le": "LE6",
+    "topic": "Kursziele",
+    "type": "mc",
+    "question": "Welche der folgenden Kursziele wurden in der abschließenden Zusammenfassung genannt?",
+    "options": [
+      { "text": "Preispolitik in den Gesamtkontext des Marketing-Mix einordnen können.", "correct": true },
+      { "text": "Unterschiede zwischen rationaler Entscheidungstheorie und Verhaltenstheorie verstehen.", "correct": true },
+      { "text": "Die wichtigsten Arten temporärer Preisänderungen kennen.", "correct": true },
+      { "text": "Ein eigenes KI-Modell zur Preisoptimierung programmieren können.", "correct": false }
+    ],
+    "explanation": "Die Kursziele sind konzeptionell-inhaltlicher Natur; ein eigenes KI-Modell zu programmieren war kein genanntes Lernziel."
+  },
+  {
+    "id": "le6-open-01",
+    "le": "LE6",
+    "topic": "Preismanagement-Prozess",
+    "type": "open",
+    "question": "Fassen Sie die 6 Phasen des Preismanagement-Prozesses in der richtigen Reihenfolge zusammen.",
+    "points": 3,
+    "keyPoints": [
+      "1. Preisanalyse",
+      "2. Preisstrategie",
+      "3. Preisfestlegung",
+      "4. Preisdurchsetzung",
+      "5. Preiscontrolling",
+      "6. Preisanpassung"
+    ],
+    "modelAnswer": "Die 6 Phasen lauten in dieser Reihenfolge: Preisanalyse, Preisstrategie, Preisfestlegung, Preisdurchsetzung, Preiscontrolling, Preisanpassung."
+  },
+  {
+    "id": "le6-open-02",
+    "le": "LE6",
+    "topic": "Klausurformat",
+    "type": "open",
+    "question": "Nennen Sie die wichtigsten Punkte zum Klausurformat (Dauer, Aufteilung, Punktevergabe).",
+    "points": 3,
+    "keyPoints": [
+      "60 Minuten Bearbeitungszeit",
+      "50% Vorlesungsinhalte, 50% Präsentationscharts",
+      "15 MC-Fragen à 2 Punkte (30 Punkte) + offene Fragen (30 Punkte), je ca. 30 Minuten",
+      "'0/2'-Prinzip bei MC: volle Punktzahl nur bei vollständig korrekter (Mehrfach-)Antwort, keine Minuspunkte"
+    ],
+    "modelAnswer": "Die Klausur dauert 60 Minuten und besteht zu 50% aus Vorlesungsinhalten und zu 50% aus Präsentationscharts. Sie gliedert sich in 15 Multiple-Choice-Fragen à 2 Punkte (insgesamt 30 Punkte, ca. 30 Minuten) und offene Fragen (ebenfalls ca. 30 Punkte/30 Minuten). Bei MC-Fragen können eine oder mehrere Antworten richtig sein; es gilt das '0/2'-Prinzip (volle Punktzahl nur bei komplett korrekter Antwort, sonst 0 Punkte, aber keine Minuspunkte)."
+  }
+]
